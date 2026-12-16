@@ -65,7 +65,7 @@ svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(
 <script>
 const r=String.raw;
 // h:힌트 p:문제읽기 d:설계 s:풀이 g:그래프 c:검산 k:POINT a:답
-const FIG={"r623": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"A B C D 도로망\"><path d=\"M100 30Q175.0 27.0 250 24\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q165.0 82.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q19.4 67.1 70 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q150.6 102.9 70 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q240.0 79.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q181.0 68.3 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q299.0 89.7 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M70 140Q150.0 137.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"30\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"100\" y=\"35\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"250\" cy=\"24\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"250\" y=\"29\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"70\" cy=\"140\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"70\" y=\"145\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"230\" cy=\"134\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"230\" y=\"139\" text-anchor=\"middle\" style=\"\">D</text></svg>", "r642": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"A B C D 도로망, B와 C 사이에 도로 추가\"><path d=\"M36 100Q121.1 101.7 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q84.9 30.3 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q215.3 108.8 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q237.0 66.0 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q258.7 23.2 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q81.3 176.8 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q103.0 134.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q124.7 91.2 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q255.1 169.7 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q218.9 98.3 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"36\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"36\" y=\"105\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"170\" cy=\"32\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"37\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"170\" cy=\"168\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"304\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"304\" y=\"105\" text-anchor=\"middle\" style=\"\">D</text><text x=\"170\" y=\"110\" text-anchor=\"middle\" style=\"font-size:34px\">?</text></svg>", "r643": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"A B C D 도로망\"><path d=\"M36 100Q124.7 108.8 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q103.0 66.0 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q81.3 23.2 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q220.7 98.1 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q253.3 33.9 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q86.7 166.1 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q119.3 101.9 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q258.7 176.8 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q237.0 134.0 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q215.3 91.2 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q134.0 100.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q206.0 100.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"36\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"36\" y=\"105\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"170\" cy=\"32\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"37\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"170\" cy=\"168\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"304\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"304\" y=\"105\" text-anchor=\"middle\" style=\"\">D</text></svg>", "r644": "<svg viewBox=\"0 0 340 225\" role=\"img\" aria-label=\"A B C D E 도로망\"><path d=\"M105 190Q172.5 190.0 240 190\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q172.5 234.0 240 190\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q262.5 140.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q295.3 154.8 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q229.7 125.2 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q195.0 140.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q90.0 140.0 75 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M75 90Q180.0 90.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M75 90Q127.5 55.0 180 20\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M180 20Q232.5 55.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M180 20Q259.1 15.1 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190C5 140 40 20 180 20\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"190\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"105\" y=\"195\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"240\" cy=\"190\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"240\" y=\"195\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"285\" cy=\"90\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"180\" cy=\"20\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"180\" y=\"25\" text-anchor=\"middle\" style=\"\">D</text><circle cx=\"75\" cy=\"90\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"75\" y=\"95\" text-anchor=\"middle\" style=\"\">E</text></svg>", "flower": "<svg viewBox=\"0 0 340 212\" role=\"img\" aria-label=\"위아래에 꽃잎 세 개씩, 가운데 선분\"><path d=\"M170 72C134.5 14.0 205.5 14.0 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72C216.8 22.7 235.2 91.3 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72C104.8 91.3 123.2 22.7 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C205.5 200.0 134.5 200.0 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C235.2 122.7 216.8 191.3 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C123.2 191.3 104.8 122.7 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72V142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"72\" r=\"4\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"142\" r=\"4\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"184\" y=\"92\" text-anchor=\"middle\" style=\"\">A</text></svg>", "m635": "<svg viewBox=\"0 0 340 195\" role=\"img\" aria-label=\"E가 가운데, 둘레에 A D C B\"><path d=\"M70 45Q90 15 170 22Q250 12 272 45Q295 90 270 160Q230 190 170 176Q95 190 68 155Q45 95 70 45Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 22L170 75M62 100L135 100M205 98L281 98M170 130L170 176\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 75H205V130H135Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"115\" y=\"65\" text-anchor=\"middle\" style=\"\">A</text><text x=\"225\" y=\"65\" text-anchor=\"middle\" style=\"\">D</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" style=\"\">E</text><text x=\"115\" y=\"145\" text-anchor=\"middle\" style=\"\">B</text><text x=\"225\" y=\"145\" text-anchor=\"middle\" style=\"\">C</text></svg>", "m636": "<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"A, C, D, B로 나눈 직사각형\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 10L90 140M119.7 90H280M205 10V90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"88\" y=\"70\" text-anchor=\"middle\" style=\"\">A</text><text x=\"165\" y=\"55\" text-anchor=\"middle\" style=\"\">C</text><text x=\"245\" y=\"55\" text-anchor=\"middle\" style=\"\">D</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" style=\"\">B</text></svg>", "m637": "<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"원 둘레의 A B C D\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 10V140M60 75H280\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"135\" cy=\"75\" r=\"28\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"95\" y=\"42\" text-anchor=\"middle\" style=\"\">A</text><text x=\"215\" y=\"42\" text-anchor=\"middle\" style=\"\">D</text><text x=\"95\" y=\"118\" text-anchor=\"middle\" style=\"\">B</text><text x=\"215\" y=\"118\" text-anchor=\"middle\" style=\"\">C</text></svg>", "m638": "<svg viewBox=\"0 0 340 160\" role=\"img\" aria-label=\"두 평행한 선으로 나눈 A B C D E\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M118 10L280 85M60 75L218 150M158 28.5L119 103M230 62L188 136\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"92\" y=\"50\" text-anchor=\"middle\" style=\"\">A</text><text x=\"232\" y=\"36\" text-anchor=\"middle\" style=\"\">B</text><text x=\"172\" y=\"90\" text-anchor=\"middle\" style=\"\">C</text><text x=\"100\" y=\"132\" text-anchor=\"middle\" style=\"\">D</text><text x=\"248\" y=\"122\" text-anchor=\"middle\" style=\"\">E</text></svg>", "house": "<svg viewBox=\"0 0 340 210\" role=\"img\" aria-label=\"지붕 삼각형과 대각선으로 나눈 사각형\"><path d=\"M110 80L170 20L230 80Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"80\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M110 80L230 200M230 80L110 200\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"62\" text-anchor=\"middle\" style=\"\">⑤</text><text x=\"170\" y=\"112\" text-anchor=\"middle\" style=\"\">①</text><text x=\"208\" y=\"145\" text-anchor=\"middle\" style=\"\">②</text><text x=\"170\" y=\"182\" text-anchor=\"middle\" style=\"\">③</text><text x=\"132\" y=\"145\" text-anchor=\"middle\" style=\"\">④</text></svg>", "trap": "<svg viewBox=\"0 0 340 160\" role=\"img\" aria-label=\"위에서부터 1번부터 5번까지의 사다리꼴\"><path d=\"M43 12H297L306 38H34Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"31\" text-anchor=\"middle\" style=\"\">1</text><path d=\"M61 40H279L288 66H52Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"59\" text-anchor=\"middle\" style=\"\">2</text><path d=\"M79 68H261L270 94H70Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"87\" text-anchor=\"middle\" style=\"\">3</text><path d=\"M97 96H243L252 122H88Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"115\" text-anchor=\"middle\" style=\"\">4</text><path d=\"M115 124H225L234 150H106Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"143\" text-anchor=\"middle\" style=\"\">5</text></svg>", "tree4": "<svg viewBox=\"0 0 340 165\" role=\"img\" aria-label=\"A가 b를 집는 경우의 수형도 세 갈래\"><text x=\"70\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">A</text><text x=\"136\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">B</text><text x=\"202\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">C</text><text x=\"268\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">D</text><path d=\"M45 28H295\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"70\" y=\"106\" text-anchor=\"middle\" style=\"\">b</text><text x=\"136\" y=\"61\" text-anchor=\"middle\" style=\"\">a</text><text x=\"202\" y=\"61\" text-anchor=\"middle\" style=\"\">d</text><text x=\"268\" y=\"61\" text-anchor=\"middle\" style=\"\">c</text><path d=\"M80 101L126 56M146 56H192M212 56H258\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><text x=\"136\" y=\"107\" text-anchor=\"middle\" style=\"\">c</text><text x=\"202\" y=\"107\" text-anchor=\"middle\" style=\"\">d</text><text x=\"268\" y=\"107\" text-anchor=\"middle\" style=\"\">a</text><path d=\"M80 101L126 102M146 102H192M212 102H258\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><text x=\"136\" y=\"153\" text-anchor=\"middle\" style=\"\">d</text><text x=\"202\" y=\"153\" text-anchor=\"middle\" style=\"\">a</text><text x=\"268\" y=\"153\" text-anchor=\"middle\" style=\"\">c</text><path d=\"M80 101L126 148M146 148H192M212 148H258\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/></svg>"};
+const FIG={"r623": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"A B C D 도로망\"><path d=\"M100 30Q175.0 27.0 250 24\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q165.0 82.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q19.4 67.1 70 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q150.6 102.9 70 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q240.0 79.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q181.0 68.3 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q299.0 89.7 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M70 140Q150.0 137.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"30\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"100\" y=\"35\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"250\" cy=\"24\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"250\" y=\"29\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"70\" cy=\"140\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"70\" y=\"145\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"230\" cy=\"134\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"230\" y=\"139\" text-anchor=\"middle\" style=\"\">D</text></svg>", "r642": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"A B C D 도로망, B와 C 사이에 도로 추가\"><path d=\"M36 100Q121.1 101.7 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q84.9 30.3 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q215.3 108.8 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q237.0 66.0 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q258.7 23.2 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q81.3 176.8 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q103.0 134.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q124.7 91.2 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q255.1 169.7 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q218.9 98.3 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"36\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"36\" y=\"105\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"170\" cy=\"32\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"37\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"170\" cy=\"168\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"304\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"304\" y=\"105\" text-anchor=\"middle\" style=\"\">D</text><text x=\"170\" y=\"110\" text-anchor=\"middle\" style=\"font-size:34px\">?</text></svg>", "r643": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"A B C D 도로망\"><path d=\"M36 100Q124.7 108.8 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q103.0 66.0 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q81.3 23.2 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q220.7 98.1 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q253.3 33.9 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q86.7 166.1 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q119.3 101.9 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q258.7 176.8 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q237.0 134.0 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q215.3 91.2 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q134.0 100.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q206.0 100.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"36\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"36\" y=\"105\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"170\" cy=\"32\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"37\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"170\" cy=\"168\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"304\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"304\" y=\"105\" text-anchor=\"middle\" style=\"\">D</text></svg>", "r644": "<svg viewBox=\"0 0 340 225\" role=\"img\" aria-label=\"A B C D E 도로망\"><path d=\"M105 190Q172.5 190.0 240 190\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q172.5 234.0 240 190\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q262.5 140.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q295.3 154.8 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q229.7 125.2 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q195.0 140.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q90.0 140.0 75 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M75 90Q180.0 90.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M75 90Q127.5 55.0 180 20\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M180 20Q232.5 55.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M180 20Q259.1 15.1 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190C5 140 40 20 180 20\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"190\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"105\" y=\"195\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"240\" cy=\"190\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"240\" y=\"195\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"285\" cy=\"90\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"180\" cy=\"20\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"180\" y=\"25\" text-anchor=\"middle\" style=\"\">D</text><circle cx=\"75\" cy=\"90\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"75\" y=\"95\" text-anchor=\"middle\" style=\"\">E</text></svg>", "flower": "<svg viewBox=\"0 0 340 212\" role=\"img\" aria-label=\"위아래에 꽃잎 세 개씩, 가운데 선분\"><path d=\"M170 72C134.5 14.0 205.5 14.0 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72C216.8 22.7 235.2 91.3 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72C104.8 91.3 123.2 22.7 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C205.5 200.0 134.5 200.0 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C235.2 122.7 216.8 191.3 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C123.2 191.3 104.8 122.7 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72V142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"72\" r=\"4\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"142\" r=\"4\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"184\" y=\"92\" text-anchor=\"middle\" style=\"\">A</text></svg>", "m635": "<svg viewBox=\"0 0 340 195\" role=\"img\" aria-label=\"E가 가운데, 둘레에 A D C B\"><path d=\"M70 45Q90 15 170 22Q250 12 272 45Q295 90 270 160Q230 190 170 176Q95 190 68 155Q45 95 70 45Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 22L170 75M62 100L135 100M205 98L281 98M170 130L170 176\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 75H205V130H135Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"115\" y=\"65\" text-anchor=\"middle\" style=\"\">A</text><text x=\"225\" y=\"65\" text-anchor=\"middle\" style=\"\">D</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" style=\"\">E</text><text x=\"115\" y=\"145\" text-anchor=\"middle\" style=\"\">B</text><text x=\"225\" y=\"145\" text-anchor=\"middle\" style=\"\">C</text></svg>", "m636": "<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"A, C, D, B로 나눈 직사각형\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 10L90 140M119.7 90H280M205 10V90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"88\" y=\"70\" text-anchor=\"middle\" style=\"\">A</text><text x=\"165\" y=\"55\" text-anchor=\"middle\" style=\"\">C</text><text x=\"245\" y=\"55\" text-anchor=\"middle\" style=\"\">D</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" style=\"\">B</text></svg>", "m637": "<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"원 둘레의 A B C D\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 10V140M60 75H280\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"135\" cy=\"75\" r=\"28\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"95\" y=\"42\" text-anchor=\"middle\" style=\"\">A</text><text x=\"215\" y=\"42\" text-anchor=\"middle\" style=\"\">D</text><text x=\"95\" y=\"118\" text-anchor=\"middle\" style=\"\">B</text><text x=\"215\" y=\"118\" text-anchor=\"middle\" style=\"\">C</text></svg>", "m638": "<svg viewBox=\"0 0 340 160\" role=\"img\" aria-label=\"두 평행한 선으로 나눈 A B C D E\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M118 10L280 85M60 75L218 150M158 28.5L119 103M230 62L188 136\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"92\" y=\"50\" text-anchor=\"middle\" style=\"\">A</text><text x=\"232\" y=\"36\" text-anchor=\"middle\" style=\"\">B</text><text x=\"172\" y=\"90\" text-anchor=\"middle\" style=\"\">C</text><text x=\"100\" y=\"132\" text-anchor=\"middle\" style=\"\">D</text><text x=\"248\" y=\"122\" text-anchor=\"middle\" style=\"\">E</text></svg>", "house": "<svg viewBox=\"0 0 340 210\" role=\"img\" aria-label=\"지붕 삼각형과 대각선으로 나눈 사각형\"><path d=\"M110 80L170 20L230 80Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"80\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M110 80L230 200M230 80L110 200\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"62\" text-anchor=\"middle\" style=\"\">⑤</text><text x=\"170\" y=\"112\" text-anchor=\"middle\" style=\"\">①</text><text x=\"208\" y=\"145\" text-anchor=\"middle\" style=\"\">②</text><text x=\"170\" y=\"182\" text-anchor=\"middle\" style=\"\">③</text><text x=\"132\" y=\"145\" text-anchor=\"middle\" style=\"\">④</text></svg>", "trap": "<svg viewBox=\"0 0 340 160\" role=\"img\" aria-label=\"위에서부터 1번부터 5번까지의 사다리꼴\"><path d=\"M43 12H297L306 38H34Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"31\" text-anchor=\"middle\" style=\"\">1</text><path d=\"M61 40H279L288 66H52Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"59\" text-anchor=\"middle\" style=\"\">2</text><path d=\"M79 68H261L270 94H70Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"87\" text-anchor=\"middle\" style=\"\">3</text><path d=\"M97 96H243L252 122H88Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"115\" text-anchor=\"middle\" style=\"\">4</text><path d=\"M115 124H225L234 150H106Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"143\" text-anchor=\"middle\" style=\"\">5</text></svg>", "d4": "<svg viewBox=\"0 0 340 274\" role=\"img\" aria-label=\"4명 교란순열 9가지 수형도\"><text x=\"42\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">A</text><text x=\"128\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">B</text><text x=\"212\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">C</text><text x=\"298\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">D</text><path d=\"M12 28H328\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"42\" y=\"78\" text-anchor=\"middle\">b</text><path d=\"M52 73L118 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"52\" text-anchor=\"middle\">a</text><path d=\"M138 47L202 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"52\" text-anchor=\"middle\">d</text><path d=\"M222 47L288 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"52\" text-anchor=\"middle\">c</text><path d=\"M52 73L118 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"78\" text-anchor=\"middle\">c</text><path d=\"M138 73L202 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"78\" text-anchor=\"middle\">d</text><path d=\"M222 73L288 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"78\" text-anchor=\"middle\">a</text><path d=\"M52 73L118 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"104\" text-anchor=\"middle\">d</text><path d=\"M138 99L202 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"104\" text-anchor=\"middle\">a</text><path d=\"M222 99L288 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"104\" text-anchor=\"middle\">c</text><text x=\"42\" y=\"156\" text-anchor=\"middle\">c</text><path d=\"M52 151L118 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"130\" text-anchor=\"middle\">a</text><path d=\"M138 125L202 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"130\" text-anchor=\"middle\">d</text><path d=\"M222 125L288 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"130\" text-anchor=\"middle\">b</text><path d=\"M52 151L118 164\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"169\" text-anchor=\"middle\">d</text><path d=\"M138 164L202 151\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"156\" text-anchor=\"middle\">a</text><path d=\"M222 151L288 151\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"156\" text-anchor=\"middle\">b</text><path d=\"M138 164L202 177\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"182\" text-anchor=\"middle\">b</text><path d=\"M222 177L288 177\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"182\" text-anchor=\"middle\">a</text><text x=\"42\" y=\"234\" text-anchor=\"middle\">d</text><path d=\"M52 229L118 203\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"208\" text-anchor=\"middle\">a</text><path d=\"M138 203L202 203\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"208\" text-anchor=\"middle\">b</text><path d=\"M222 203L288 203\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"208\" text-anchor=\"middle\">c</text><path d=\"M52 229L118 242\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"247\" text-anchor=\"middle\">c</text><path d=\"M138 242L202 229\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"234\" text-anchor=\"middle\">a</text><path d=\"M222 229L288 229\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"234\" text-anchor=\"middle\">b</text><path d=\"M138 242L202 255\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"260\" text-anchor=\"middle\">b</text><path d=\"M222 255L288 255\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"260\" text-anchor=\"middle\">a</text></svg>", "h3": "<svg viewBox=\"0 0 340 92\" role=\"img\" aria-label=\"C D E 수형도 2가지\"><text x=\"57\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">C</text><text x=\"170\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">D</text><text x=\"283\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">E</text><path d=\"M12 28H328\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"57\" y=\"52\" text-anchor=\"middle\">d</text><path d=\"M67 47L160 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"170\" y=\"52\" text-anchor=\"middle\">e</text><path d=\"M180 47L273 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"283\" y=\"52\" text-anchor=\"middle\">c</text><text x=\"57\" y=\"78\" text-anchor=\"middle\">e</text><path d=\"M67 73L160 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"170\" y=\"78\" text-anchor=\"middle\">c</text><path d=\"M180 73L273 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"283\" y=\"78\" text-anchor=\"middle\">d</text></svg>", "h4": "<svg viewBox=\"0 0 340 274\" role=\"img\" aria-label=\"B C D E 수형도 9가지\"><text x=\"42\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">B</text><text x=\"128\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">C</text><text x=\"212\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">D</text><text x=\"298\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">E</text><path d=\"M12 28H328\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"42\" y=\"78\" text-anchor=\"middle\">c</text><path d=\"M52 73L118 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"52\" text-anchor=\"middle\">a</text><path d=\"M138 47L202 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"52\" text-anchor=\"middle\">e</text><path d=\"M222 47L288 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"52\" text-anchor=\"middle\">d</text><path d=\"M52 73L118 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"78\" text-anchor=\"middle\">d</text><path d=\"M138 73L202 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"78\" text-anchor=\"middle\">e</text><path d=\"M222 73L288 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"78\" text-anchor=\"middle\">a</text><path d=\"M52 73L118 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"104\" text-anchor=\"middle\">e</text><path d=\"M138 99L202 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"104\" text-anchor=\"middle\">a</text><path d=\"M222 99L288 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"104\" text-anchor=\"middle\">d</text><text x=\"42\" y=\"156\" text-anchor=\"middle\">d</text><path d=\"M52 151L118 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"130\" text-anchor=\"middle\">a</text><path d=\"M138 125L202 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"130\" text-anchor=\"middle\">e</text><path d=\"M222 125L288 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"130\" text-anchor=\"middle\">c</text><path d=\"M52 151L118 164\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"169\" text-anchor=\"middle\">e</text><path d=\"M138 164L202 151\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"156\" text-anchor=\"middle\">a</text><path d=\"M222 151L288 151\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"156\" text-anchor=\"middle\">c</text><path d=\"M138 164L202 177\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"182\" text-anchor=\"middle\">c</text><path d=\"M222 177L288 177\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"182\" text-anchor=\"middle\">a</text><text x=\"42\" y=\"234\" text-anchor=\"middle\">e</text><path d=\"M52 229L118 203\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"208\" text-anchor=\"middle\">a</text><path d=\"M138 203L202 203\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"208\" text-anchor=\"middle\">c</text><path d=\"M222 203L288 203\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"208\" text-anchor=\"middle\">d</text><path d=\"M52 229L118 242\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"128\" y=\"247\" text-anchor=\"middle\">d</text><path d=\"M138 242L202 229\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"234\" text-anchor=\"middle\">a</text><path d=\"M222 229L288 229\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"234\" text-anchor=\"middle\">c</text><path d=\"M138 242L202 255\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"212\" y=\"260\" text-anchor=\"middle\">c</text><path d=\"M222 255L288 255\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"298\" y=\"260\" text-anchor=\"middle\">a</text></svg>", "d3": "<svg viewBox=\"0 0 340 92\" role=\"img\" aria-label=\"3명 수형도 2가지\"><text x=\"57\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">A</text><text x=\"170\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">B</text><text x=\"283\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">C</text><path d=\"M12 28H328\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"57\" y=\"52\" text-anchor=\"middle\">b</text><path d=\"M67 47L160 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"170\" y=\"52\" text-anchor=\"middle\">c</text><path d=\"M180 47L273 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"283\" y=\"52\" text-anchor=\"middle\">a</text><text x=\"57\" y=\"78\" text-anchor=\"middle\">c</text><path d=\"M67 73L160 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"170\" y=\"78\" text-anchor=\"middle\">a</text><path d=\"M180 73L273 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"283\" y=\"78\" text-anchor=\"middle\">b</text></svg>", "t646": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"사다리꼴 색칠 수형도 5가지\"><text x=\"34\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">1번</text><text x=\"102\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">2번</text><text x=\"170\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">3번</text><text x=\"238\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">4번</text><text x=\"306\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">5번</text><path d=\"M12 28H328\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34\" y=\"104\" text-anchor=\"middle\">빨</text><path d=\"M44 99L92 60\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"102\" y=\"65\" text-anchor=\"middle\">노</text><path d=\"M112 60L160 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"170\" y=\"52\" text-anchor=\"middle\">빨</text><path d=\"M180 47L228 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"238\" y=\"52\" text-anchor=\"middle\">파</text><path d=\"M248 47L296 47\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"306\" y=\"52\" text-anchor=\"middle\">노</text><path d=\"M112 60L160 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"170\" y=\"78\" text-anchor=\"middle\">파</text><path d=\"M180 73L228 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"238\" y=\"78\" text-anchor=\"middle\">빨</text><path d=\"M248 73L296 73\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"306\" y=\"78\" text-anchor=\"middle\">노</text><path d=\"M44 99L92 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"102\" y=\"130\" text-anchor=\"middle\">파</text><path d=\"M112 125L160 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"170\" y=\"104\" text-anchor=\"middle\">빨</text><path d=\"M180 99L228 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"238\" y=\"104\" text-anchor=\"middle\">파</text><path d=\"M248 99L296 99\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"306\" y=\"104\" text-anchor=\"middle\">노</text><path d=\"M112 125L160 138\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"170\" y=\"143\" text-anchor=\"middle\">노</text><path d=\"M180 138L228 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"238\" y=\"130\" text-anchor=\"middle\">빨</text><path d=\"M248 125L296 125\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"306\" y=\"130\" text-anchor=\"middle\">노</text><path d=\"M180 138L228 151\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"238\" y=\"156\" text-anchor=\"middle\">파</text><path d=\"M248 151L296 151\" stroke=\"var(--ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"306\" y=\"156\" text-anchor=\"middle\">노</text></svg>"};
 function ann(spec){return'<div class="an">'+spec.split("|").map(it=>{const i=it.indexOf("~"),tex=v=>katex.renderToString(v,{throwOnError:false});
 if(i<0)return'<div class="op">'+tex(it==="×"?"\\times":it==="−"?"-":it)+"</div>";
 return"<div><small>"+it.slice(0,i)+'</small><svg class="arc" viewBox="0 0 40 9" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8Q20 -3 38 8" fill="none" stroke="#1d2fd0" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>'+tex(it.slice(i+1))+"</div>"}).join("")+"</div>"}
@@ -78,10 +78,15 @@ $x,\ y,\ z$는 양의 정수
 d:r`① 계수가 큰 $x$로 경우 나누기
 ② 각 경우 $(y,\ z)$의 개수 세기
 ③ 모두 더하기`,
-s:r`$y,\ z$는 $1$ 이상이므로 $2x\le 6$
-ⅰ) $x=1$ 일 때 $y+z=6$ : $5$개
-ⅱ) $x=2$ 일 때 $y+z=4$ : $3$개
-ⅲ) $x=3$ 일 때 $y+z=2$ : $1$개
+s:r`$y,\ z$는 $1$ 이상이라 $y+z\ge2$
+$2x=8-(y+z)$ 이므로 $x=1,\ 2,\ 3$
+ⅰ) $x=1$ 일 때 $y+z=6$
+$(y,z)=(1,5),\ (2,4),\ (3,3)$
+$\qquad\quad(4,2),\ (5,1)$ → $5$개
+ⅱ) $x=2$ 일 때 $y+z=4$
+$(y,z)=(1,3),\ (2,2),\ (3,1)$ → $3$개
+ⅲ) $x=3$ 일 때 $y+z=2$
+$(y,z)=(1,1)$ → $1$개
 $$\therefore\ 5+3+1=9$$`,
 c:r`**양의 정수**이므로 $0$은 넣지 않아요.`,
 k:r`**계수가 가장 큰 문자**부터 값을 정해 경우를 나눈다.`,a:r`$9$`},
@@ -95,18 +100,22 @@ p:r`$2000$원 · $3000$원 · $5000$원 노트
 d:r`① 개수를 $x,\ y,\ z$로 놓고 식 세우기
 ② 계수가 큰 $z$로 경우 나누기
 ③ 각 경우 $(x,\ y)$ 세기`,
-s:r`$2000x+3000y+5000z=30000$
-$$2x+3y+5z=30\quad(x,\ y,\ z\ge1)$$
+s:r`$2000$원 $x$권 · $3000$원 $y$권 · $5000$원 $z$권
+$$2000x+3000y+5000z=30000$$
+양변을 $1000$으로 나눠요.
+$$2x+3y+5z=30$$
+세 종류 모두 $1$권 이상이에요.
 ⅰ) $z=1$ : $2x+3y=25$
-$y=1,\ 3,\ 5,\ 7$ → $4$개
+$(x,y)=(11,1),\ (8,3)$
+$\qquad\quad(5,5),\ (2,7)$ → $4$개
 ⅱ) $z=2$ : $2x+3y=20$
-$y=2,\ 4,\ 6$ → $3$개
+$(x,y)=(7,2),\ (4,4),\ (1,6)$ → $3$개
 ⅲ) $z=3$ : $2x+3y=15$
-$y=1,\ 3$ → $2$개
+$(x,y)=(6,1),\ (3,3)$ → $2$개
 ⅳ) $z=4$ : $2x+3y=10$
-$y=2$ → $1$개
+$(x,y)=(2,2)$ → $1$개
 ⅴ) $z=5$ : $2x+3y=5$
-$y=1$ → $1$개
+$(x,y)=(1,1)$ → $1$개
 $$\therefore\ 4+3+2+1+1=11$$`,
 c:r`**적어도 하나**씩이므로 $x,\ y,\ z$는 $0$이 될 수 없어요.`,
 k:r`**계수가 가장 큰 문자**로 경우를 나누고, 홀짝을 보면 빨리 찾는다.`,a:r`$11$`},
@@ -131,9 +140,15 @@ $x,\ y$는 자연수
 구하는 것: 순서쌍의 개수`,
 d:r`① 계수가 큰 $y$로 경우 나누기
 ② 각 경우 $x$의 개수 세기`,
-s:r`ⅰ) $y=1$ : $2x\le12$ → $6$개
-ⅱ) $y=2$ : $2x\le7$ → $3$개
-ⅲ) $y=3$ : $2x\le2$ → $1$개
+s:r`$x,\ y$는 자연수라 $1$부터예요.
+$y=4$ 이면 $2x\le-3$ 이라 안 돼요.
+ⅰ) $y=1$ : $2x\le12$, $x\le6$
+$(1,1),\ (2,1),\ (3,1)$
+$(4,1),\ (5,1),\ (6,1)$ → $6$개
+ⅱ) $y=2$ : $2x\le7$, $x\le3$
+$(1,2),\ (2,2),\ (3,2)$ → $3$개
+ⅲ) $y=3$ : $2x\le2$, $x\le1$
+$(1,3)$ → $1$개
 $$\therefore\ 6+3+1=10$$`,
 k:r`**계수가 큰 문자**로 경우를 나눈다.`,a:r`⑤ $10$`},
 613:{h:r`'적어도 하나'가 홀수가 아닌 경우는 어떤 경우일까요?`,
@@ -143,8 +158,12 @@ p:r`서로 다른 주사위 3개
 d:r`① 전체 경우의 수
 ② 모두 짝수인 경우
 ③ 전체에서 빼기`,
-s:r`(적어도 하나 홀수) $=$ 전체 $-$ (모두 짝수)
-@A«전체~6^3|−|모두<br>짝수~3^3»
+s:r`'적어도 1개가 홀수'를 바로 세면
+홀수가 $1$개·$2$개·$3$개인 경우로 나눠야 해요.
+반대인 '모두 짝수'를 빼는 게 간단해요.
+전체 : 주사위마다 $1$ ~ $6$ 의 $6$가지
+모두 짝수 : 주사위마다 $2,\ 4,\ 6$ 의 $3$가지
+@A«전체~6\times6\times6|−|모두 짝수~3\times3\times3»
 $$216-27=189$$`,
 k:r`**'적어도'** → 전체에서 반대를 뺀다.`,a:r`⑤ $189$`},
 614:{h:r`두 눈의 합은 몇부터 몇까지 될 수 있을까요?
@@ -156,12 +175,14 @@ d:r`① 합이 될 수 있는 소수 찾기
 ② 합마다 경우 세기
 ③ 모두 더하기`,
 s:r`합은 $2$ ~ $12$ 이므로
-소수는 $2,\ 3,\ 5,\ 7,\ 11$
-합이 $2$ : $1$가지
-합이 $3$ : $2$가지
-합이 $5$ : $4$가지
-합이 $7$ : $6$가지
-합이 $11$ : $2$가지
+그중 소수는 $2,\ 3,\ 5,\ 7,\ 11$
+합이 $2$ : $(1,1)$ → $1$가지
+합이 $3$ : $(1,2),\ (2,1)$ → $2$가지
+합이 $5$ : $(1,4),\ (2,3)$
+$\qquad\quad\ \ (3,2),\ (4,1)$ → $4$가지
+합이 $7$ : $(1,6),\ (2,5),\ (3,4)$
+$\qquad\quad\ \ (4,3),\ (5,2),\ (6,1)$ → $6$가지
+합이 $11$ : $(5,6),\ (6,5)$ → $2$가지
 $$\therefore\ 1+2+4+6+2=15$$`,
 k:r`**합**으로 경우를 나눠 더한다.`,a:r`④ $15$`},
 615:{h:r`$4$의 배수와 $5$의 배수를 그냥 더하면 두 번 세는 수는 없을까요?`,
@@ -171,7 +192,14 @@ p:r`1부터 100까지의 자연수
 d:r`① 4의 배수 세기
 ② 5의 배수 세기
 ③ 겹치는 20의 배수 빼기`,
-s:r`@A«4의<br>배수~25|+|5의<br>배수~20|−|20의<br>배수~5»
+s:r`$4$의 배수 : $4,\ 8,\ 12,\ \cdots,\ 100$
+$100\div4=25$ → $25$개
+$5$의 배수 : $5,\ 10,\ 15,\ \cdots,\ 100$
+$100\div5=20$ → $20$개
+두 번 센 수는 $4$와 $5$의 공배수,
+즉 $20$의 배수예요.
+$20,\ 40,\ 60,\ 80,\ 100$ → $5$개
+@A«4의<br>배수~25|+|5의<br>배수~20|−|20의<br>배수~5»
 $$25+20-5=40$$`,
 c:r`$20,\ 40,\ \cdots$ 은 두 번 세어지므로 한 번 빼요.`,
 k:r`**'또는'** → 더하고, 겹치는 것은 뺀다.`,a:r`$40$`},
@@ -184,13 +212,21 @@ x축과 적어도 한 점에서 만남
 구하는 것: 순서쌍의 개수`,
 d:r`① 판별식 $D\ge0$ 세우기
 ② $a$의 값마다 가능한 $b$ 세기`,
-s:r`$$D=a^2-8b\ge0$$
+s:r`$x$축과 적어도 한 점에서 만나므로
+$x^2+ax+2b=0$ 이 실근을 가져야 해요.
+$$D=a^2-4\times2b\ge0$$
 $$a^2\ge8b$$
-ⅰ) $a=1,\ 2$ : 없음
-ⅱ) $a=3$ : $b=1$ → $1$개
-ⅲ) $a=4$ : $b=1,\ 2$ → $2$개
-ⅳ) $a=5$ : $b=1,\ 2,\ 3$ → $3$개
-ⅴ) $a=6$ : $b=1,\ 2,\ 3,\ 4$ → $4$개
+$a$는 $1$ ~ $6$ 이니까 하나씩 넣어 봐요.
+ⅰ) $a=1,\ 2$ : $a^2<8$ → 없음
+ⅱ) $a=3$ : $8b\le9$
+$(3,1)$ → $1$개
+ⅲ) $a=4$ : $8b\le16$
+$(4,1),\ (4,2)$ → $2$개
+ⅳ) $a=5$ : $8b\le25$
+$(5,1),\ (5,2),\ (5,3)$ → $3$개
+ⅴ) $a=6$ : $8b\le36$
+$(6,1),\ (6,2)$
+$(6,3),\ (6,4)$ → $4$개
 $$\therefore\ 1+2+3+4=10$$`,
 c:r`**적어도 한 점**이므로 접하는 $D=0$ 도 포함해요.`,
 k:r`$x$축과 만나면 **$D\ge0$**, 그다음 표처럼 차례로 센다.`,a:r`③ $10$`},
@@ -220,10 +256,12 @@ p:r`A·B·C·D 네 사람의 선물
 구하는 것: 경우의 수`,
 d:r`① A가 B의 것을 집는 경우를 수형도로 세기
 ② C·D의 것을 집는 경우도 같음`,
-s:r`각자의 선물을 $a,\ b,\ c,\ d$ 라 해요.
-A가 $b$를 집는 경우를 수형도로 그려요.
-@H«tree4»
-A가 $c,\ d$를 집는 경우도 $3$가지씩이에요.
+s:r`A·B·C·D의 선물을 $a,\ b,\ c,\ d$ 라 해요.
+자기 선물은 집을 수 없어요.
+그래서 A는 $b,\ c,\ d$ 중 하나를 집어요.
+수형도로 모두 그려 봐요.
+@H«d4»
+A가 $b,\ c,\ d$를 집을 때 $3$가지씩이에요.
 $$\therefore\ 3\times3=9$$`,
 k:r`모두 남의 것 → 수형도. $3$명이면 **$2$** · $4$명이면 **$9$** · $5$명이면 **$44$** 는 기억!`,a:r`$9$`},
 619:{h:r`A가 B의 모자를 가져갔을 때, B가 A의 모자를 가져가는지에 따라 무엇이 달라질까요?`,
@@ -233,14 +271,18 @@ p:r`5명이 모자를 다시 가져감
 d:r`① A가 B의 모자를 가져간 경우 생각하기
 ② B가 A의 것 / 다른 것으로 나누기
 ③ 4배 하기`,
-s:r`각자의 모자를 $a,\ b,\ c,\ d,\ e$ 라 해요.
-A가 $b$를 가져간 경우
+s:r`A·B·C·D·E의 모자를 $a,\ b,\ c,\ d,\ e$ 라 해요.
+A는 자기 것을 뺀 $b,\ c,\ d,\ e$ 중 하나
+→ 먼저 A가 $b$를 가져간 경우를 세요.
+남은 모자는 $a,\ c,\ d,\ e$ 예요.
 ⅰ) B가 $a$를 가져갈 때
-C·D·E $3$명이 모두 남의 것 : $2$가지
+C·D·E가 모두 남의 모자
+@H«h3»
+$2$가지
 ⅱ) B가 $a$가 아닌 것을 가져갈 때
-B는 $a$를 자기 것처럼 생각하면
-$4$명이 모두 남의 것 : $9$가지
-A가 $c,\ d,\ e$를 가져가도 같아요.
+B는 $c,\ d,\ e$ 중 하나
+@H«h4»
+$9$가지
 @A«A가 가져갈<br>모자~4|×|(|B가 a~2|+|B가 a가<br>아님~9|)»
 $$4\times11=44$$`,
 k:r`$3$명이면 **$2$** · $4$명이면 **$9$** · $5$명이면 **$44$**`,a:r`⑤ $44$`},
@@ -252,9 +294,14 @@ p:r`5명의 이름 카드 5장
 d:r`① 자기 카드를 받을 1명 고르기
 ② 나머지 4명이 모두 남의 카드
 ③ 곱하기`,
-s:r`(1) $5$명 중 $1$명 고르기 : $ {}_5\mathrm{C}_1=5$
-(2) $4$명이 모두 남의 카드 : $9$가지
-(3)
+s:r`(1) 자기 카드를 받는 $1$명은
+A·B·C·D·E 중 한 명 → $5$가지
+(2) 남은 $4$명을 A·B·C·D,
+카드를 $a,\ b,\ c,\ d$ 라 해요.
+모두 자기 것이 아닌 카드를 받아야 해요.
+@H«d4»
+$9$가지
+(3) (1)의 각 경우마다 (2)가 $9$가지씩
 @A«자기 카드<br>받는 1명~5|×|나머지 4명은<br>모두 남의 것~9»
 $$5\times9=45$$`,
 c:r`나머지 $4$명을 $4!$로 세면 안 돼요.
@@ -267,7 +314,11 @@ p:r`상의 4종류
 구하는 것: 착용하는 경우의 수`,
 d:r`① 각각 하나씩 고르기
 ② 곱의 법칙`,
-s:r`@A«상의~4|×|바지~3|×|신발~2»
+s:r`상의를 고르고, 그 각각에 대해
+바지를 고르고, 또 신발을 골라요.
+상의 $1$벌마다 바지가 $3$가지,
+그 각각에 신발이 $2$가지씩 이어져요.
+@A«상의~4|×|바지~3|×|신발~2»
 $$4\times3\times2=24$$`,
 k:r`**잇달아(동시에)** 일어나면 곱한다.`,a:r`$24$`},
 622:{h:r`전개한 항 하나는 각 괄호에서 무엇을 뽑아 만들까요?
@@ -278,12 +329,17 @@ p:r`$(a+b)(p+q+r)(x+y+z)$ 전개
 (3) p를 포함하지 않는 항`,
 d:r`① 괄호마다 고를 수 있는 문자 수 세기
 ② 곱하기`,
-s:r`(1)
+s:r`항 하나는 괄호 $3$개에서
+문자를 **하나씩** 뽑아 곱한 것이에요.
+예를 들면 $apx,\ bqz$
+문자가 모두 달라서 겹치는 항은 없어요.
+(1) $a,b$ 중 하나 · $p,q,r$ 중 하나 · $x,y,z$ 중 하나
 @A«첫 괄호~2|×|둘째<br>괄호~3|×|셋째<br>괄호~3»
 $$=18$$
-(2) 첫 괄호는 $a$ 하나
+(2) 첫 괄호에서는 $a$만 골라야 해요.
 $$1\times3\times3=9$$
-(3) 둘째 괄호는 $q,\ r$ 두 개
+(3) 둘째 괄호에서는 $p$를 빼고
+$q,\ r$ 중 하나를 골라요.
 $$2\times2\times3=12$$`,
 k:r`항의 개수 = **괄호마다 고르는 수**의 곱`,a:r`(1) $18$ (2) $9$ (3) $12$`},
 623:{h:r`A에서 D로 가려면 처음에 어디로 갈 수 있을까요?
@@ -294,7 +350,10 @@ p:r`네 지점 A·B·C·D의 도로망
 d:r`① 거치는 지점으로 경우 나누기
 ② 구간마다 곱하고 경우끼리 더하기`,
 s:r`@H«r623»
-ⅰ) A → D : $1$가지
+도로 개수를 구간마다 세요.
+같은 지점은 다시 못 가므로
+길은 다음 $3$가지예요.
+ⅰ) A → D : 바로 가는 길 $1$가지
 ⅱ) A → B → D
 @A«A→B~1|×|B→D~3»
 $$=3$$
@@ -312,9 +371,13 @@ d:r`① 위 꽃잎 3개를 모두 그리기
 ② 선분을 따라 내려가기
 ③ 아래 꽃잎 3개 그리기`,
 s:r`@H«flower»
-선분은 한 번만 지나므로
-위 꽃잎을 **모두** 그리고 내려가야 해요.
-@A«위 꽃잎<br>순서~3!|×|각 꽃잎<br>방향~2^3|×|아래 꽃잎<br>순서~3!|×|각 꽃잎<br>방향~2^3»
+위와 아래를 잇는 선분은 $1$개라서
+한 번 내려가면 다시 못 올라와요.
+그래서 A에서 위 꽃잎을 **모두** 그리고
+내려가서 아래 꽃잎을 그려요.
+꽃잎 $3$개를 그리는 순서 : $3\times2\times1=6$
+꽃잎마다 왼쪽·오른쪽 출발 : $2\times2\times2=8$
+@A«위 꽃잎<br>순서~3!|×|위 꽃잎<br>방향~2^3|×|아래 꽃잎<br>순서~3!|×|아래 꽃잎<br>방향~2^3»
 $$48\times48=2304$$`,
 c:r`꽃잎 하나는 왼쪽·오른쪽 **두 방향**으로 그릴 수 있어요.`,
 k:r`**돌아올 수 없는 선**을 먼저 찾고, 순서 $\times$ 방향`,a:r`⑤ $2304$`},
@@ -328,9 +391,15 @@ d:r`① 소인수분해
 ② 개수: (지수$+1$)의 곱
 ③ 총합: 거듭제곱의 합의 곱`,
 s:r`$$100=2^2\times5^2$$
-@A«2를 0–2번~3|×|5를 0–2번~3»
+약수는 $2$를 $0$ ~ $2$번,
+$5$를 $0$ ~ $2$번 곱해서 만들어요.
+$5^0$일 때 : $1,\ 2,\ 4$
+$5^1$일 때 : $5,\ 10,\ 20$
+$5^2$일 때 : $25,\ 50,\ 100$
+@A«2를 고르는<br>방법~3|×|5를 고르는<br>방법~3»
 $$a=9$$
-$$b=(1+2+2^2)(1+5+5^2)$$
+위의 약수를 모두 더하면
+$$b=(1+2+4)(1+5+25)$$
 $$=7\times31=217$$
 $$\therefore\ a+b=226$$`,
 k:r`$p^mq^n$ 의 약수 : 개수 **$(m+1)(n+1)$**`,a:r`① $226$`},
@@ -339,9 +408,15 @@ p:r`120과 180
 구하는 것: 양의 공약수의 개수`,
 d:r`① 최대공약수 구하기
 ② 최대공약수의 약수 개수 세기`,
-s:r`공약수는 **최대공약수의 약수**예요.
-$$120=2^3\cdot3\cdot5,\quad180=2^2\cdot3^2\cdot5$$
+s:r`$$120=2^3\cdot3\cdot5$$
+$$180=2^2\cdot3^2\cdot5$$
+두 수를 모두 나누는 수는
+**최대공약수의 약수**예요.
+최대공약수는 지수가 작은 쪽을 골라요.
 $$G=2^2\cdot3\cdot5=60$$
+$60$의 약수
+$1,\ 2,\ 3,\ 4,\ 5,\ 6$
+$10,\ 12,\ 15,\ 20,\ 30,\ 60$
 $$(2+1)(1+1)(1+1)=12$$`,
 k:r`공약수의 개수 = **최대공약수의 약수 개수**`,a:r`③ $12$`},
 627:{h:r`곱이 짝수가 아닌 경우는 세 눈이 어떤 경우일까요?`,
@@ -351,7 +426,12 @@ p:r`서로 다른 주사위 A·B·C
 d:r`① 전체
 ② 곱이 홀수 (모두 홀수)
 ③ 빼기`,
-s:r`@A«전체~6^3|−|모두<br>홀수~3^3»
+s:r`하나라도 짝수면 곱은 짝수예요.
+곱이 홀수인 것은 셋 다 홀수일 때뿐이라
+전체에서 그 경우를 빼요.
+전체 : 주사위마다 $6$가지
+모두 홀수 : 주사위마다 $1,\ 3,\ 5$ 의 $3$가지
+@A«전체~6\times6\times6|−|모두 홀수~3\times3\times3»
 $$216-27=189$$`,
 k:r`**곱이 짝수** = 전체 $-$ 모두 홀수`,a:r`⑤ $189$`},
 628:{h:r`추 하나를 두고 할 수 있는 선택은 몇 가지일까요?
@@ -361,12 +441,15 @@ p:r`1g·5g·25g·125g 추 각 1개
 구하는 것: 잴 수 있는 무게의 수`,
 d:r`① 추마다 사용 / 사용 안 함
 ② 모두 안 쓰는 경우 빼기`,
-s:r`추마다 쓴다 / 안 쓴다 $2$가지
+s:r`추마다 올린다 / 안 올린다 $2$가지예요.
 @A«1g~2|×|5g~2|×|25g~2|×|125g~2|−|0g~1»
 $$16-1=15$$
-작은 추를 모두 합해도 다음 추보다 가벼워서
-같은 무게가 생기지 않아요.
-($1+5+25=31<125$)`,
+$1$개 : $1,\ 5,\ 25,\ 125$
+$2$개 : $6,\ 26,\ 126$
+$\qquad\ \ 30,\ 130,\ 150$
+$3$개 : $31,\ 131,\ 151,\ 155$
+$4$개 : $156$
+같은 무게가 없으므로 $15$가지예요.`,
 k:r`**쓴다 / 안 쓴다** → $2^n-1$`,a:r`④ $15$`},
 629:{h:r`각 자리에 올 수 있는 숫자를 각각 적어 볼까요?
 백의 자리에 $0$이 올 수 있나요?`,
@@ -377,7 +460,8 @@ p:r`세 자리 자연수
 구하는 것: 개수`,
 d:r`① 자리마다 가능한 숫자 세기
 ② 곱하기`,
-s:r`백의 자리 : $2,\ 4,\ 6,\ 8$
+s:r`백의 자리에는 $0$이 못 와요.
+백의 자리 : $2,\ 4,\ 6,\ 8$
 십의 자리 : $1,\ 3,\ 5,\ 7,\ 9$
 일의 자리 : $2,\ 3,\ 5,\ 7$
 @A«백~4|×|십~5|×|일~4»
@@ -391,8 +475,13 @@ p:r`100부터 500까지의 홀수
 구하는 것: 개수`,
 d:r`① 백의 자리 홀수 / 짝수로 나누기
 ② 일의 자리 → 십의 자리 순서로 고르기`,
-s:r`$500$은 홀수가 아니므로 백의 자리는 $1$ ~ $4$
+s:r`$500$은 홀수가 아니므로
+백의 자리는 $1,\ 2,\ 3,\ 4$
+일의 자리는 $1,\ 3,\ 5,\ 7,\ 9$ (홀수)
+백의 자리가 홀수면 일의 자리에서
+그 숫자 하나를 빼야 해요.
 ⅰ) 백의 자리가 $1,\ 3$ 일 때
+십의 자리는 $10$개 중 쓴 $2$개를 뺀 $8$개
 @A«백~2|×|일: 남은<br>홀수~4|×|십~8»
 $$=64$$
 ⅱ) 백의 자리가 $2,\ 4$ 일 때
@@ -409,7 +498,13 @@ p:r`10원 4개
 구하는 것: 지불 방법의 수`,
 d:r`① 종류마다 0개부터 세기
 ② 곱하고 0원 빼기`,
-s:r`@A«10원<br>0–4개~5|×|100원<br>0–3개~4|×|1000원<br>0–1장~2|−|0원~1»
+s:r`$10$원 : $0,1,2,3,4$개 → $5$가지
+$100$원 : $0,1,2,3$개 → $4$가지
+$1000$원 : $0,1$장 → $2$가지
+$10$원 $4$개는 $40$원이라
+$100$원과 겹치지 않아요.
+모두 $0$개인 $0$원 $1$가지를 빼요.
+@A«10원~5|×|100원~4|×|1000원~2|−|0원~1»
 $$40-1=39$$`,
 c:r`**$0$개**를 쓰는 것도 한 가지예요.`,
 k:r`지불 방법 : **(개수$+1$)의 곱 $-1$**`,a:r`② $39$`},
@@ -421,7 +516,12 @@ p:r`10000원 2장
 구하는 것: 지불 방법의 수`,
 d:r`① 종류마다 0장부터 세기
 ② 곱하고 0원 빼기`,
-s:r`@A«10000원~3|×|5000원~4|×|1000원~5|−|0원~1»
+s:r`지불 **방법**은 어떤 지폐를 몇 장 쓰는지예요.
+$10000$원 : $0,1,2$장 → $3$가지
+$5000$원 : $0,1,2,3$장 → $4$가지
+$1000$원 : $0,1,2,3,4$장 → $5$가지
+모두 $0$장인 $1$가지를 빼요.
+@A«10000원~3|×|5000원~4|×|1000원~5|−|0원~1»
 $$60-1=59$$`,
 c:r`**방법**의 수는 금액이 같아도 지폐 구성이 다르면 따로 세요.`,
 k:r`지불 **방법** : (장수$+1$)의 곱 $-1$`,a:r`⑤ $59$`},
@@ -434,11 +534,16 @@ p:r`1000원 4장
 구하는 것: 지불 금액의 수`,
 d:r`① 10000원을 5000원 2장으로 바꾸기
 ② 바꾼 장수로 세기`,
-s:r`$5000$원 $2$장 $=10000$원 → 금액이 겹쳐요.
-$10000$원 $3$장 $=5000$원 $6$장
+s:r`**금액**을 세므로 같은 금액은 한 번만 세요.
+예) $10000$원 $1$장 $=5000$원 $2$장
+그래서 $10000$원 $3$장을
+$5000$원 $6$장으로 바꿔요.
 → $5000$원 $8$장, $1000$원 $4$장
-($1000$원 $4$장은 $5000$원이 안 되므로 그대로)
-@A«5000원<br>0–8장~9|×|1000원<br>0–4장~5|−|0원~1»
+$1000$원은 다 모아도 $4000$원이라
+$5000$원과 겹치지 않아요.
+$5000$원 : $0$ ~ $8$장 → $9$가지
+$1000$원 : $0$ ~ $4$장 → $5$가지
+@A«5000원~9|×|1000원~5|−|0원~1»
 $$45-1=44$$`,
 c:r`그대로 $3\times5\times4-1$ 로 세면
 같은 금액을 여러 번 세게 돼요.`,
@@ -452,13 +557,20 @@ p:r`50원 3개
 구하는 것: $m+n$`,
 d:r`① 방법의 수 $m$
 ② 큰 동전을 50원으로 바꿔 금액의 수 $n$`,
-s:r`@A«50원~4|×|100원~5|×|500원~3|−|0원~1»
+s:r`**방법의 수** $m$
+$50$원 $0$ ~ $3$개 → $4$가지
+$100$원 $0$ ~ $4$개 → $5$가지
+$500$원 $0$ ~ $2$개 → $3$가지
+@A«50원~4|×|100원~5|×|500원~3|−|0원~1»
 $$m=59$$
-금액은 겹치므로 모두 $50$원으로 바꿔요.
+**금액의 수** $n$
+같은 금액이 생기므로 $50$원으로 바꿔요.
+$50$원 $3$개
 $100$원 $4$개 → $50$원 $8$개
 $500$원 $2$개 → $50$원 $20$개
-($50$원 $3$개로 $100$원을 만들 수 있어 빈틈이 없어요.)
-$50$원 $31$개이므로 $n=31$
+모두 $3+8+20=31$개
+$50$원부터 $1550$원까지
+빈틈없이 만들 수 있어서 $n=31$
 $$\therefore\ m+n=90$$`,
 k:r`**방법**은 그대로 곱, **금액**은 작은 돈으로 바꾸기`,a:r`① $90$`},
 635:{h:r`가장 많은 영역과 이웃한 곳은 어디일까요?
@@ -470,6 +582,7 @@ d:r`① E부터 칠하기
 ② A → B 칠하기
 ③ C가 A와 같은 색 / 다른 색`,
 s:r`@H«m635»
+이웃한 곳은 색이 달라야 해요.
 E는 모두와 이웃하므로 먼저 칠해요. : $4$가지
 ⅰ) A·C가 같은 색
 @A«E~4|×|A~3|×|B~2|×|C : A와<br>같은 색~1|×|D : E·A색<br>빼고~2»
@@ -521,11 +634,13 @@ d:r`① C → A → B 칠하기
 ② E가 A와 같은 색 / 다른 색
 ③ D 칠하기`,
 s:r`@H«m638»
+$5$가지 색을 써요.
 C·A·B는 서로 모두 이웃해요.
 @A«C~5|×|A~4|×|B~3»
 $$=60$$
 ⅰ) E가 A와 같은 색
-D : C·A색 빼고 $3$가지
+E는 A와 같은 색이라 $1$가지
+D는 C·A색 빼고 $3$가지
 $$60\times1\times3=180$$
 ⅱ) E가 A와 다른 색
 E : C·B·A색 빼고 $2$가지
@@ -560,9 +675,15 @@ a+b+ab가 홀수
 구하는 것: 경우의 수`,
 d:r`① 홀짝 4가지 경우 확인
 ② 홀수가 되는 경우 세기`,
-s:r`홀수 $5$장, 짝수 $4$장
-(짝, 짝) → 짝
-(홀, 짝), (짝, 홀), (홀, 홀) → 홀
+s:r`$1$ ~ $9$ 에는 홀수 $5$장, 짝수 $4$장
+$a,\ b$의 홀짝에 따라 $a+b+ab$를 봐요.
+(짝·짝) : 짝$+$짝 → 짝
+(짝·홀) : 홀$+$짝 → **홀**
+(홀·짝) : 홀$+$짝 → **홀**
+(홀·홀) : 짝$+$홀 → **홀**
+(짝·짝)만 빼면 돼요.
+전체 : 첫 장 $9$가지, 둘째 장 $8$가지
+(짝·짝) : 첫 장 $4$가지, 둘째 장 $3$가지
 @A«전체~9\times8|−|(짝·짝)~4\times3»
 $$72-12=60$$`,
 c:r`카드를 다시 넣지 않으므로 (짝, 짝)은 $4\times3$ 이에요.`,
@@ -574,12 +695,18 @@ abc+a+b+c가 홀수
 d:r`① 홀수의 개수(0~3)로 경우 나누기
 ② 홀짝 확인
 ③ 해당하는 경우 세기`,
-s:r`ⅰ) 홀 $0$개 : 짝$+$짝 $=$ 짝
-ⅱ) 홀 $1$개 : 짝$+$홀 $=$ **홀**
-ⅲ) 홀 $2$개 : 짝$+$짝 $=$ 짝
-ⅳ) 홀 $3$개 : 홀$+$홀 $=$ 짝
-(앞은 $abc$, 뒤는 $a+b+c$)
-@A«홀수가 될<br>자리~3|×|홀수~3|×|짝수~3^2»
+s:r`$abc$ 는 셋 다 홀수일 때만 홀수,
+$a+b+c$ 는 홀수가 $1$개나 $3$개면 홀수
+홀수의 개수로 나눠 봐요.
+ⅰ) $0$개 : 짝$+$짝 $=$ 짝
+ⅱ) $1$개 : 짝$+$홀 $=$ **홀**
+ⅲ) $2$개 : 짝$+$짝 $=$ 짝
+ⅳ) $3$개 : 홀$+$홀 $=$ 짝
+홀수가 **딱 $1$개**인 경우만 세요.
+홀수가 나올 주사위 : $a,\ b,\ c$ 중 $3$가지
+그 주사위 : $1,\ 3,\ 5$ 의 $3$가지
+나머지 둘 : 각각 $2,\ 4,\ 6$ 의 $3$가지
+@A«홀수인<br>주사위~3|×|홀수~3|×|짝수 2개~3\times3»
 $$=81$$`,
 k:r`홀짝 문제는 **홀수의 개수**로 나눈다.`,a:r`④ $81$`},
 642:{h:r`B와 C 사이에 도로를 $x$개 놓으면 길은 몇 종류가 될까요?`,
@@ -592,6 +719,9 @@ d:r`① 추가 도로를 $x$개로 놓기
 ③ 합이 $77$`,
 s:r`@H«r642»
 추가하는 도로를 $x$개라 해요.
+그림에서 도로 수를 세면
+A-B $2$개, B-D $3$개
+A-C $3$개, C-D $2$개
 A → B → D : $2\times3=6$
 A → C → D : $3\times2=6$
 A → B → C → D : $2\times x\times2=4x$
@@ -607,6 +737,9 @@ p:r`네 도시 A·B·C·D의 도로망
 d:r`① 거치는 순서 4가지
 ② 곱하고 더하기`,
 s:r`@H«r643»
+그림에서 도로 수를 세면
+A-B $3$개, B-D $2$개
+A-C $2$개, C-D $3$개, B-C $2$개
 A → B → D : $3\times2=6$
 A → C → D : $2\times3=6$
 A → B → C → D : $3\times2\times3=18$
@@ -621,6 +754,9 @@ p:r`다섯 지점 A~E의 도로망
 d:r`① 거치는 지점으로 경우 나누기
 ② 각각 곱하고 더하기`,
 s:r`@H«r644»
+그림에서 도로 수를 세면
+A-B $2$개, B-C $3$개, C-D $2$개
+나머지는 $1$개씩이에요.
 A → C : $1$
 A → B → C : $2\times3=6$
 A → D → C : $1\times2=2$
@@ -638,7 +774,9 @@ p:r`주제 A 3장
 구하는 것: 경우의 수`,
 d:r`① 두 주제 고르기
 ② 각각 곱하고 더하기`,
-s:r`ⅰ) A·B : $3\times4=12$
+s:r`두 주제를 고르면 $3$가지
+각 주제에서 $1$장씩 뽑아 곱해요.
+ⅰ) A·B : $3\times4=12$
 ⅱ) B·C : $4\times5=20$
 ⅲ) C·A : $5\times3=15$
 $$\therefore\ 12+20+15=47$$`,
@@ -658,11 +796,7 @@ s:r`@H«trap»
 @A«1번~3|×|5번 : 1번과<br>다른 색~2»
 $$=6$$
 $1$번 = 빨, $5$번 = 노 일 때 $2,3,4$번
-빨 ― (노, 빨, 파) ― 노
-빨 ― (노, 파, 빨) ― 노
-빨 ― (파, 빨, 파) ― 노
-빨 ― (파, 노, 빨) ― 노
-빨 ― (파, 노, 파) ― 노
+@H«t646»
 $5$가지
 $$\therefore\ 6\times5=30$$`,
 k:r`**양 끝을 먼저** 정하고 사이는 수형도로`,a:r`$30$`},
@@ -674,15 +808,16 @@ B에는 A와 다른 종류로 9송이
 구하는 것: 고르는 경우의 수`,
 d:r`① A의 꽃 종류로 나누기
 ② 남은 두 종류로 9송이 만들기`,
-s:r`ⅰ) A에 장미
-카(0~6) $+$ 백(0~8) $=9$
-카네이션 $1$ ~ $6$송이 → $6$가지
-ⅱ) A에 카네이션
-장(0~8) $+$ 백(0~8) $=9$
-장미 $1$ ~ $8$송이 → $8$가지
-ⅲ) A에 백합
-장(0~8) $+$ 카(0~6) $=9$
-카네이션 $1$ ~ $6$송이 → $6$가지
+s:r`B에는 A의 꽃을 뺀 두 종류로 $9$송이
+ⅰ) A에 장미 → (카네이션·백합)
+$(1,8),\ (2,7),\ (3,6)$
+$(4,5),\ (5,4),\ (6,3)$ → $6$가지
+ⅱ) A에 카네이션 → (장미·백합)
+$(1,8),\ (2,7),\ (3,6),\ (4,5)$
+$(5,4),\ (6,3),\ (7,2),\ (8,1)$ → $8$가지
+ⅲ) A에 백합 → (장미·카네이션)
+$(3,6),\ (4,5),\ (5,4)$
+$(6,3),\ (7,2),\ (8,1)$ → $6$가지
 $$\therefore\ 6+8+6=20$$`,
 c:r`같은 종류는 구분하지 않으므로 **송이 수**만 세요.`,
 k:r`A의 종류로 나누고, B는 **한 종류의 개수**만 정하면 끝`,a:r`$20$`},
@@ -695,18 +830,26 @@ p:r`세 자리 자연수
 d:r`① 큰 수 = 두 수의 합인 숫자 묶음 찾기
 ② 0 포함 / 두 수가 같음 / 모두 다름
 ③ 자리에 배열하기`,
-s:r`ⅰ) $0$이 있을 때 : $(k,\ k,\ 0)$, $k=1$ ~ $9$
-배열은 $kk0,\ k0k$ → $9\times2=18$
-ⅱ) 두 수가 같을 때 : $(2k,\ k,\ k)$
-$(2,1,1),\ (4,2,2),\ (6,3,3),\ (8,4,4)$
-$4\times3=12$
-ⅲ) 세 수가 모두 다를 때
-큰 수 $3$ : $1$묶음
-큰 수 $4$ : $1$묶음
-큰 수 $5,\ 6$ : $2$묶음씩
-큰 수 $7,\ 8$ : $3$묶음씩
-큰 수 $9$ : $4$묶음
-$16\times3!=96$
+s:r`세 숫자 중 하나가 나머지 둘의 합
+ⅰ) $0$이 있을 때 : $(k,\ k,\ 0)$, $k=1$ ~ $9$
+자리에 놓으면 $kk0,\ k0k$ 의 $2$가지
+$$9\times2=18$$
+ⅱ) $0$이 없고 두 수가 같을 때
+$(2,1,1),\ (4,2,2)$
+$(6,3,3),\ (8,4,4)$
+자리에 놓으면 $3$가지씩
+$$4\times3=12$$
+ⅲ) $0$이 없고 세 수가 다를 때
+큰 수 $3$ : $(3,1,2)$
+큰 수 $4$ : $(4,1,3)$
+큰 수 $5$ : $(5,1,4),\ (5,2,3)$
+큰 수 $6$ : $(6,1,5),\ (6,2,4)$
+큰 수 $7$ : $(7,1,6),\ (7,2,5),\ (7,3,4)$
+큰 수 $8$ : $(8,1,7),\ (8,2,6),\ (8,3,5)$
+큰 수 $9$ : $(9,1,8),\ (9,2,7)$
+$\qquad\qquad(9,3,6),\ (9,4,5)$
+모두 $16$묶음이고 배열은 $3!=6$가지씩
+$$16\times6=96$$
 $$\therefore\ 18+12+96=126$$`,
 c:r`$0$은 백의 자리에 올 수 없어요.`,
 k:r`숫자 **묶음**을 먼저 찾고, 그다음 **배열**`,a:r`⑤ $126$`},
@@ -718,10 +861,13 @@ p:r`서로 다른 주사위 2개
 d:r`① 둘 다 홀수
 ② 하나는 홀수, 하나는 2 또는 6
 ③ 전체에서 빼기`,
-s:r`$4$의 배수가 **아닌** 경우를 세요.
-ⅰ) 둘 다 홀수 : $3\times3=9$
-ⅱ) 하나 홀수, 하나는 $2,\ 6$
-@A«홀수<br>자리~2|×|홀수~3|×|2·6~2»
+s:r`곱이 $4$의 배수가 **아닌** 경우를 세요.
+곱에 $2$가 없거나 딱 $1$번 들어간 경우예요.
+ⅰ) 둘 다 홀수 ($2$가 없음)
+$1,\ 3,\ 5$ 끼리 : $3\times3=9$
+ⅱ) 하나는 홀수, 하나는 $2$ 또는 $6$
+어느 주사위가 홀수인지 $2$가지
+@A«홀수인<br>주사위~2|×|홀수~3|×|2 또는 6~2»
 $$=12$$
 $$\therefore\ 36-(9+12)=15$$`,
 c:r`$4$는 혼자서 $4$의 배수라서 ⅱ)에 넣지 않아요.`,
@@ -753,11 +899,17 @@ A·B가 하나씩 선택
 d:r`① 버거만 같은 경우
 ② 음료수만 같은 경우
 ③ 더하기`,
-s:r`ⅰ) 버거만 같을 때
-@A«A의 주문~4\times3|×|B : 버거<br>같게~1|×|B : 음료<br>다르게~2»
+s:r`A가 먼저 주문하고, B가 조건에 맞춰 골라요.
+A의 주문 : 버거 $4$가지, 음료 $3$가지
+ⅰ) 버거만 같을 때
+B의 버거는 A와 같은 $1$가지
+B의 음료는 A와 다른 $2$가지
+@A«A의 주문~4\times3|×|B의 버거~1|×|B의 음료~2»
 $$=24$$
 ⅱ) 음료수만 같을 때
-@A«A의 주문~4\times3|×|B : 버거<br>다르게~3|×|B : 음료<br>같게~1»
+B의 버거는 A와 다른 $3$가지
+B의 음료는 A와 같은 $1$가지
+@A«A의 주문~4\times3|×|B의 버거~3|×|B의 음료~1»
 $$=36$$
 $$\therefore\ 24+36=60$$`,
 k:r`**A를 먼저** 정하고, B를 조건에 맞게`,a:r`② $60$`},
@@ -770,10 +922,17 @@ d:r`① 720 소인수분해
 ② 소수마다 a가 가질 지수 정하기
 ③ 곱하기`,
 s:r`$$720=2^4\times3^2\times5$$
-$a$의 지수 $\le$ $b$의 지수이므로
-$a$는 각 지수의 **절반까지** 가져요.
-@A«2의 지수<br>0·1·2~3|×|3의 지수<br>0·1~2|×|5의 지수<br>0~1»
-$$=6$$`,
+$a$가 $b$의 약수이므로
+소수마다 ($a$의 지수) $\le$ ($b$의 지수)
+두 지수의 합은 정해져 있어요.
+$2$ : 합이 $4$ → $a$는 $0,\ 1,\ 2$
+$3$ : 합이 $2$ → $a$는 $0,\ 1$
+$5$ : 합이 $1$ → $a$는 $0$
+@A«2의 지수~3|×|3의 지수~2|×|5의 지수~1»
+$$=6$$
+$(a,b)=(1,720),\ (2,360)$
+$\qquad\quad(4,180),\ (3,240)$
+$\qquad\quad(6,120),\ (12,60)$`,
 c:r`$5$는 $1$개뿐이라 $b$가 가져가야 해요.`,
 k:r`**약수 관계**는 소인수의 지수로 비교한다.`,a:r`② $6$`},
 653:{h:r`'적어도 $3$명'은 몇 명인 경우들로 나눌까요?
@@ -784,13 +943,19 @@ p:r`6명의 이름 카드 6장
 d:r`① 3명 / 4명 / 6명으로 나누기
 ② 자기 카드 받는 사람 고르기
 ③ 나머지는 모두 남의 것`,
-s:r`ⅰ) $3$명
-@A«3명<br>고르기~{}_6\mathrm{C}_3|×|나머지 3명<br>모두 남의 것~2»
-$$=40$$
-ⅱ) $4$명
-@A«4명<br>고르기~{}_6\mathrm{C}_4|×|나머지 2명<br>서로 바꾸기~1»
-$$=15$$
-ⅲ) $6$명 : $1$가지
+s:r`자기 카드를 받는 사람이 $3$명 이상
+ⅰ) 딱 $3$명
+$6$명 중 $3$명 고르기
+$$ {}_6\mathrm{C}_3=\dfrac{6\cdot5\cdot4}{3\cdot2\cdot1}=20$$
+남은 $3$명(A·B·C)은 모두 남의 카드
+@H«d3»
+$2$가지
+$$20\times2=40$$
+ⅱ) 딱 $4$명
+$$ {}_6\mathrm{C}_4=\dfrac{6\cdot5}{2\cdot1}=15$$
+남은 $2$명은 서로 바꿔 갖는 $1$가지
+$$15\times1=15$$
+ⅲ) $6$명 모두 : $1$가지
 $$\therefore\ 40+15+1=56$$`,
 c:r`$5$명이 맞으면 남은 $1$명도 자기 카드라서
 **정확히 $5$명**인 경우는 없어요.`,
@@ -803,10 +968,16 @@ p:r`$0,\ 1,\ 2,\ 3,\ 4,\ 5$ 중 서로 다른 5개
 d:r`① 일의 자리 0
 ② 일의 자리 2 또는 4
 ③ 더하기`,
-s:r`ⅰ) 일의 자리가 $0$
-남은 $5$개로 네 자리 : $ {}_5\mathrm{P}_4=120$
-ⅱ) 일의 자리가 $2,\ 4$
-@A«일의<br>자리~2|×|만의 자리<br>(0 제외)~4|×|가운데<br>3자리~{}_4\mathrm{P}_3»
+s:r`짝수이려면 일의 자리가 $0,\ 2,\ 4$
+맨 앞(만의 자리)에는 $0$이 못 와요.
+ⅰ) 일의 자리가 $0$
+$0$은 이미 썼으니 $1$ ~ $5$ 중
+$4$개를 차례로 놓아요.
+$$ {}_5\mathrm{P}_4=5\times4\times3\times2=120$$
+ⅱ) 일의 자리가 $2$ 또는 $4$
+만의 자리 : $0$과 일의 자리를 뺀 $4$가지
+가운데 $3$자리 : 남은 $4$개($0$ 포함)에서
+@A«일의<br>자리~2|×|만의<br>자리~4|×|가운데<br>3자리~4\times3\times2»
 $$2\times4\times24=192$$
 $$\therefore\ 120+192=312$$`,
 c:r`맨 앞자리에는 $0$이 올 수 없어요.`,
@@ -834,6 +1005,9 @@ d:r`① 5가 꼭 있어야 함
 s:r`$15=3\times5$ 이므로
 $5$가 있고, $3$ 또는 $6$도 있어야 해요.
 전체에서 '$5$ 없음 또는 $3,6$ 없음'을 빼요.
+$5$ 없음 : $1,2,3,4,6$ 의 $5$가지씩
+$3,6$ 없음 : $1,2,4,5$ 의 $4$가지씩
+둘 다 없음 : $1,2,4$ 의 $3$가지씩
 @A«전체~6^3|−|(|5 없음~5^3|+|3·6 없음~4^3|−|둘 다 없음~3^3|)»
 $$216-(125+64-27)$$
 $$=216-162=54$$`,
@@ -846,8 +1020,12 @@ p:r`서로 다른 주사위 2개
 d:r`① 둘 다 홀수
 ② 둘 다 짝수
 ③ 더하기`,
-s:r`ⅰ) (홀, 홀) : $3\times3=9$
-ⅱ) (짝, 짝) : $3\times3=9$
+s:r`합이 짝수가 되려면
+(홀$+$홀) 또는 (짝$+$짝)
+ⅰ) 둘 다 홀수
+$1,\ 3,\ 5$ 끼리 : $3\times3=9$
+ⅱ) 둘 다 짝수
+$2,\ 4,\ 6$ 끼리 : $3\times3=9$
 $$\therefore\ 9+9=18$$`,
 k:r`합이 짝수 = **홀짝이 같다**`,a:r`④ $18$`},
 };
