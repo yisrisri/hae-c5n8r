@@ -1,0 +1,978 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>이슬샘 문제 해설집 · 경우의 수·순열·조합</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{--bg:#f4f7f6;--card:#fff;--ink:#17211f;--sub:#5b6b68;--main:#0f6e64;--line:#cfdedb}
+@media (prefers-color-scheme:dark){:root{--bg:#101716;--card:#19221f;--ink:#e8f0ee;--sub:#a3b5b1;--main:#3fb5a6;--line:#2e3f3b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:14px}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b5a52,#1a9b8c);color:#fff;border-radius:18px;padding:18px 108px 16px 18px;min-height:128px;margin:2px 0 10px;box-shadow:0 4px 14px rgba(15,110,100,.25)}
+header::after{content:"y = ax² + bx + c";position:absolute;left:14px;bottom:-4px;font:italic 700 26px/1 KaTeX_Main,serif;color:#fff;opacity:.13;white-space:nowrap;pointer-events:none}
+.tag{display:inline-block;font-size:12px;background:rgba(255,255,255,.2);border-radius:20px;padding:0 10px;line-height:1.7}
+.ch{position:absolute;right:8px;bottom:0;height:116px;width:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+h1{font:400 28px/1.25 Nalgae,system-ui,sans-serif;margin:6px 0 0;letter-spacing:-.5px}
+header .sub{font-size:15px;opacity:.9}
+.chip{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;background:#fff;color:#0b5a52;border-radius:8px;padding:0 10px;line-height:1.8}
+.guide{margin:0 0 4px;font-size:14px;color:var(--sub);line-height:1.6}.guide b{color:var(--main)}.intro{margin:0 0 10px;padding:12px 14px;background:#fff8e6;border:1px solid #f0dca0;border-radius:12px;font-size:14px;line-height:1.7;color:#5a4a1a}.intro b{color:#b8741a}
+footer{text-align:center;color:var(--sub);font-size:13px;margin:18px 0 6px}
+#gate{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:0 0 10px}
+#gate h2{margin:0 0 4px;font:400 24px Nalgae,system-ui,sans-serif}
+#gate p{margin:4px 0 10px;color:var(--sub);font-size:14px;line-height:1.6}
+#gate .row,#gate .names{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+#gate input{width:100%;box-sizing:border-box;font:inherit;font-size:18px;letter-spacing:4px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:6px}
+#go{width:100%;margin-top:10px;padding:12px;background:var(--main);color:var(--bg);font-weight:700;border:0}
+#go:disabled{opacity:.4}
+#who{font-size:13px;color:var(--sub);margin:0 0 6px}#who a{color:var(--main);cursor:pointer;text-decoration:underline}
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+#nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}#out{grid-column:1/-1;min-width:0}
+button{font:inherit;padding:8px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--main);color:var(--bg);font-weight:700}
+.s{background:var(--card);border:1.5px solid var(--k);border-radius:12px;padding:8px 10px;margin:0 0 10px}
+.s>b{display:inline-block;background:color-mix(in srgb,var(--k) 18%,transparent);border-radius:6px;padding:0 8px}
+.katex-html{white-space:nowrap}
+.fit .ln{display:inline-block}.fit.mid{display:block;text-align:center;margin:.4em 0}
+.katex-display{overflow-x:auto;overflow-y:hidden;margin:.4em 0;padding:2px 0}
+svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(--ink);font-size:13px}
+.gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
+#full{width:100%;margin-bottom:10px}
+@font-face{font-family:Nalgae;src:url(nalgae.ttf)}
+.hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}
+.syn{color:#2747c9;margin:6px 0;line-height:1.5}.syn table{border-collapse:collapse;margin:0 auto}.syn td{text-align:right;padding:1px 8px;min-width:1.4em;white-space:nowrap}.syn td.dv{border-right:.5px solid}.syn td.ul{border-bottom:.5px solid}.syn td.rm{border-left:.5px solid;border-bottom:.5px solid}.syn td{border-color:rgba(39,71,201,.7)}.syn .katex-html>.base{padding:0!important}@media (prefers-color-scheme:dark){.syn{color:#9db2ff}.syn td{border-color:rgba(157,178,255,.7)}}
+.hw .s .katex-html>.base{padding:4px 0}.hw .lb .katex-html>.base,.hw .ax .katex-html>.base{padding:0}
+.hw .katex .hangul_fallback{font-family:Nalgae}
+.hw .s .katex{color:#2747c9}.hw .lb .katex,.hw .ax .katex{color:inherit}
+@media (prefers-color-scheme:dark){.hw .s .katex{color:#9db2ff}.hw .lb .katex,.hw .ax .katex{color:inherit}}
+.hw .s>b{margin-bottom:6px}
+.cvd .vd{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}.cvd .vd>b{margin-bottom:6px}
+.hw .pt{font-family:Nalgae,system-ui,sans-serif}
+.hw .s .katex{font-size:1em}
+.hw .katex-display>.katex{font-size:1em}
+.hw .lb .katex,.hw .ax .katex{font-size:1.21em}
+.em{color:#d0342c;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.an{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:6px 5px;margin:8px 0}
+.an>div{text-align:center;line-height:1.5;white-space:nowrap}.an small{display:block;font-size:14px;color:#1d2fd0;line-height:1.25}
+.an svg.arc{display:block;width:100%;min-width:30px;height:9px;margin:1px 0 0}
+.fig svg{display:block;width:100%;max-width:340px;margin:8px auto;fill:var(--ink);font-size:15px}
+@media (prefers-color-scheme:dark){.an small{color:#9db2ff}}
+</style></head><body><main>
+<header><img class="ch" src="iseul-character.png" alt="이슬샘"><span class="tag">학림수학</span><h1>수학은 이슬샘~!</h1><div class="sub">이슬샘 문제 해설집<br>(A반 공수1 정규수업)</div><span class="chip">경우의 수·순열·조합</span></header>
+<section id="gate" hidden></section><div id="app" hidden><div id="who"></div><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들을 위해 만들었어요.<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
+<div id="nav"><div id="out"></div></div>
+<footer>학림수학 김이슬T · 010-3399-3825</footer></div><iframe name="hf" hidden></iframe>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+const r=String.raw;
+// h:힌트 p:문제읽기 d:설계 s:풀이 g:그래프 c:검산 k:POINT a:답
+const FIG={"r623": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"A B C D 도로망\"><path d=\"M100 30Q175.0 27.0 250 24\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q165.0 82.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q19.4 67.1 70 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M100 30Q150.6 102.9 70 140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q240.0 79.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q181.0 68.3 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M250 24Q299.0 89.7 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M70 140Q150.0 137.0 230 134\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"30\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"100\" y=\"35\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"250\" cy=\"24\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"250\" y=\"29\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"70\" cy=\"140\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"70\" y=\"145\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"230\" cy=\"134\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"230\" y=\"139\" text-anchor=\"middle\" style=\"\">D</text></svg>", "r642": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"A B C D 도로망, B와 C 사이에 도로 추가\"><path d=\"M36 100Q121.1 101.7 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q84.9 30.3 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q215.3 108.8 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q237.0 66.0 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q258.7 23.2 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q81.3 176.8 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q103.0 134.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q124.7 91.2 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q255.1 169.7 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q218.9 98.3 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"36\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"36\" y=\"105\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"170\" cy=\"32\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"37\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"170\" cy=\"168\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"304\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"304\" y=\"105\" text-anchor=\"middle\" style=\"\">D</text><text x=\"170\" y=\"110\" text-anchor=\"middle\" style=\"font-size:34px\">?</text></svg>", "r643": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"A B C D 도로망\"><path d=\"M36 100Q124.7 108.8 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q103.0 66.0 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q81.3 23.2 170 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q220.7 98.1 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q253.3 33.9 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q86.7 166.1 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M36 100Q119.3 101.9 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q258.7 176.8 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q237.0 134.0 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 168Q215.3 91.2 304 100\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q134.0 100.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 32Q206.0 100.0 170 168\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"36\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"36\" y=\"105\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"170\" cy=\"32\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"37\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"170\" cy=\"168\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"304\" cy=\"100\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"304\" y=\"105\" text-anchor=\"middle\" style=\"\">D</text></svg>", "r644": "<svg viewBox=\"0 0 340 225\" role=\"img\" aria-label=\"A B C D E 도로망\"><path d=\"M105 190Q172.5 190.0 240 190\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q172.5 234.0 240 190\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q262.5 140.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q295.3 154.8 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M240 190Q229.7 125.2 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q195.0 140.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190Q90.0 140.0 75 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M75 90Q180.0 90.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M75 90Q127.5 55.0 180 20\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M180 20Q232.5 55.0 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M180 20Q259.1 15.1 285 90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M105 190C5 140 40 20 180 20\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"190\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"105\" y=\"195\" text-anchor=\"middle\" style=\"\">A</text><circle cx=\"240\" cy=\"190\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"240\" y=\"195\" text-anchor=\"middle\" style=\"\">B</text><circle cx=\"285\" cy=\"90\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"285\" y=\"95\" text-anchor=\"middle\" style=\"\">C</text><circle cx=\"180\" cy=\"20\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"180\" y=\"25\" text-anchor=\"middle\" style=\"\">D</text><circle cx=\"75\" cy=\"90\" r=\"13\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"75\" y=\"95\" text-anchor=\"middle\" style=\"\">E</text></svg>", "flower": "<svg viewBox=\"0 0 340 212\" role=\"img\" aria-label=\"위아래에 꽃잎 세 개씩, 가운데 선분\"><path d=\"M170 72C134.5 14.0 205.5 14.0 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72C216.8 22.7 235.2 91.3 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72C104.8 91.3 123.2 22.7 170 72\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C205.5 200.0 134.5 200.0 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C235.2 122.7 216.8 191.3 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 142C123.2 191.3 104.8 122.7 170 142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 72V142\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"72\" r=\"4\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"142\" r=\"4\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"184\" y=\"92\" text-anchor=\"middle\" style=\"\">A</text></svg>", "m635": "<svg viewBox=\"0 0 340 195\" role=\"img\" aria-label=\"E가 가운데, 둘레에 A D C B\"><path d=\"M70 45Q90 15 170 22Q250 12 272 45Q295 90 270 160Q230 190 170 176Q95 190 68 155Q45 95 70 45Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M170 22L170 75M62 100L135 100M205 98L281 98M170 130L170 176\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 75H205V130H135Z\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"115\" y=\"65\" text-anchor=\"middle\" style=\"\">A</text><text x=\"225\" y=\"65\" text-anchor=\"middle\" style=\"\">D</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" style=\"\">E</text><text x=\"115\" y=\"145\" text-anchor=\"middle\" style=\"\">B</text><text x=\"225\" y=\"145\" text-anchor=\"middle\" style=\"\">C</text></svg>", "m636": "<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"A, C, D, B로 나눈 직사각형\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 10L90 140M119.7 90H280M205 10V90\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"88\" y=\"70\" text-anchor=\"middle\" style=\"\">A</text><text x=\"165\" y=\"55\" text-anchor=\"middle\" style=\"\">C</text><text x=\"245\" y=\"55\" text-anchor=\"middle\" style=\"\">D</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" style=\"\">B</text></svg>", "m637": "<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"원 둘레의 A B C D\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M135 10V140M60 75H280\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><circle cx=\"135\" cy=\"75\" r=\"28\" fill=\"var(--card)\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"95\" y=\"42\" text-anchor=\"middle\" style=\"\">A</text><text x=\"215\" y=\"42\" text-anchor=\"middle\" style=\"\">D</text><text x=\"95\" y=\"118\" text-anchor=\"middle\" style=\"\">B</text><text x=\"215\" y=\"118\" text-anchor=\"middle\" style=\"\">C</text></svg>", "m638": "<svg viewBox=\"0 0 340 160\" role=\"img\" aria-label=\"두 평행한 선으로 나눈 A B C D E\"><rect x=\"60\" y=\"10\" width=\"220\" height=\"140\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M118 10L280 85M60 75L218 150M158 28.5L119 103M230 62L188 136\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"92\" y=\"50\" text-anchor=\"middle\" style=\"\">A</text><text x=\"232\" y=\"36\" text-anchor=\"middle\" style=\"\">B</text><text x=\"172\" y=\"90\" text-anchor=\"middle\" style=\"\">C</text><text x=\"100\" y=\"132\" text-anchor=\"middle\" style=\"\">D</text><text x=\"248\" y=\"122\" text-anchor=\"middle\" style=\"\">E</text></svg>", "house": "<svg viewBox=\"0 0 340 210\" role=\"img\" aria-label=\"지붕 삼각형과 대각선으로 나눈 사각형\"><path d=\"M110 80L170 20L230 80Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"80\" width=\"120\" height=\"120\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><path d=\"M110 80L230 200M230 80L110 200\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"62\" text-anchor=\"middle\" style=\"\">⑤</text><text x=\"170\" y=\"112\" text-anchor=\"middle\" style=\"\">①</text><text x=\"208\" y=\"145\" text-anchor=\"middle\" style=\"\">②</text><text x=\"170\" y=\"182\" text-anchor=\"middle\" style=\"\">③</text><text x=\"132\" y=\"145\" text-anchor=\"middle\" style=\"\">④</text></svg>", "trap": "<svg viewBox=\"0 0 340 160\" role=\"img\" aria-label=\"위에서부터 1번부터 5번까지의 사다리꼴\"><path d=\"M43 12H297L306 38H34Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"31\" text-anchor=\"middle\" style=\"\">1</text><path d=\"M61 40H279L288 66H52Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"59\" text-anchor=\"middle\" style=\"\">2</text><path d=\"M79 68H261L270 94H70Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"87\" text-anchor=\"middle\" style=\"\">3</text><path d=\"M97 96H243L252 122H88Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"115\" text-anchor=\"middle\" style=\"\">4</text><path d=\"M115 124H225L234 150H106Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"143\" text-anchor=\"middle\" style=\"\">5</text></svg>", "tree4": "<svg viewBox=\"0 0 340 165\" role=\"img\" aria-label=\"A가 b를 집는 경우의 수형도 세 갈래\"><text x=\"70\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">A</text><text x=\"136\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">B</text><text x=\"202\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">C</text><text x=\"268\" y=\"18\" text-anchor=\"middle\" style=\"font-weight:700\">D</text><path d=\"M45 28H295\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"70\" y=\"106\" text-anchor=\"middle\" style=\"\">b</text><text x=\"136\" y=\"61\" text-anchor=\"middle\" style=\"\">a</text><text x=\"202\" y=\"61\" text-anchor=\"middle\" style=\"\">d</text><text x=\"268\" y=\"61\" text-anchor=\"middle\" style=\"\">c</text><path d=\"M80 101L126 56M146 56H192M212 56H258\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><text x=\"136\" y=\"107\" text-anchor=\"middle\" style=\"\">c</text><text x=\"202\" y=\"107\" text-anchor=\"middle\" style=\"\">d</text><text x=\"268\" y=\"107\" text-anchor=\"middle\" style=\"\">a</text><path d=\"M80 101L126 102M146 102H192M212 102H258\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><text x=\"136\" y=\"153\" text-anchor=\"middle\" style=\"\">d</text><text x=\"202\" y=\"153\" text-anchor=\"middle\" style=\"\">a</text><text x=\"268\" y=\"153\" text-anchor=\"middle\" style=\"\">c</text><path d=\"M80 101L126 148M146 148H192M212 148H258\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/></svg>"};
+function ann(spec){return'<div class="an">'+spec.split("|").map(it=>{const i=it.indexOf("~"),tex=v=>katex.renderToString(v,{throwOnError:false});
+if(i<0)return'<div class="op">'+tex(it==="×"?"\\times":it==="−"?"-":it)+"</div>";
+return"<div><small>"+it.slice(0,i)+'</small><svg class="arc" viewBox="0 0 40 9" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8Q20 -3 38 8" fill="none" stroke="#1d2fd0" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>'+tex(it.slice(i+1))+"</div>"}).join("")+"</div>"}
+const Q={
+609:{h:r`세 문자 중 계수가 가장 큰 것은 무엇일까요?
+그 문자에 $1,\ 2,\ 3,\ \cdots$ 을 차례로 넣어 볼까요?`,
+p:r`$2x+y+z=8$
+$x,\ y,\ z$는 양의 정수
+구하는 것: 순서쌍의 개수`,
+d:r`① 계수가 큰 $x$로 경우 나누기
+② 각 경우 $(y,\ z)$의 개수 세기
+③ 모두 더하기`,
+s:r`$y,\ z$는 $1$ 이상이므로 $2x\le 6$
+ⅰ) $x=1$ 일 때 $y+z=6$ : $5$개
+ⅱ) $x=2$ 일 때 $y+z=4$ : $3$개
+ⅲ) $x=3$ 일 때 $y+z=2$ : $1$개
+$$\therefore\ 5+3+1=9$$`,
+c:r`**양의 정수**이므로 $0$은 넣지 않아요.`,
+k:r`**계수가 가장 큰 문자**부터 값을 정해 경우를 나눈다.`,a:r`$9$`},
+610:{h:r`**교재 오타!** $3000$원어치 → $30000$원어치
+세 종류를 하나씩 먼저 사면 얼마가 남을까요?
+가장 비싼 노트의 개수로 경우를 나눠 볼까요?`,
+p:r`$2000$원 · $3000$원 · $5000$원 노트
+합하여 $30000$원어치
+세 종류 모두 적어도 하나
+구하는 것: 사는 방법의 수`,
+d:r`① 개수를 $x,\ y,\ z$로 놓고 식 세우기
+② 계수가 큰 $z$로 경우 나누기
+③ 각 경우 $(x,\ y)$ 세기`,
+s:r`$2000x+3000y+5000z=30000$
+$$2x+3y+5z=30\quad(x,\ y,\ z\ge1)$$
+ⅰ) $z=1$ : $2x+3y=25$
+$y=1,\ 3,\ 5,\ 7$ → $4$개
+ⅱ) $z=2$ : $2x+3y=20$
+$y=2,\ 4,\ 6$ → $3$개
+ⅲ) $z=3$ : $2x+3y=15$
+$y=1,\ 3$ → $2$개
+ⅳ) $z=4$ : $2x+3y=10$
+$y=2$ → $1$개
+ⅴ) $z=5$ : $2x+3y=5$
+$y=1$ → $1$개
+$$\therefore\ 4+3+2+1+1=11$$`,
+c:r`**적어도 하나**씩이므로 $x,\ y,\ z$는 $0$이 될 수 없어요.`,
+k:r`**계수가 가장 큰 문자**로 경우를 나누고, 홀짝을 보면 빨리 찾는다.`,a:r`$11$`},
+611:{h:r`'음이 아닌 정수'에는 $0$이 들어갈까요?
+$x+y$가 될 수 있는 값은 무엇일까요?`,
+p:r`$x,\ y$는 음이 아닌 정수
+$x+y<3$
+구하는 것: 순서쌍의 개수`,
+d:r`① $x+y$의 값으로 경우 나누기
+② 각 경우 세어 더하기`,
+s:r`$x+y<3$ 이므로 $x+y=0,\ 1,\ 2$
+ⅰ) $x+y=0$ : $(0,0)$ → $1$개
+ⅱ) $x+y=1$ : $(0,1),\ (1,0)$ → $2$개
+ⅲ) $x+y=2$ : $(0,2),\ (1,1),\ (2,0)$ → $3$개
+$$\therefore\ 1+2+3=6$$`,
+c:r`**음이 아닌 정수**는 $0$을 포함해요.`,
+k:r`부등식은 **합의 값**마다 나눠 센다.`,a:r`③ $6$`},
+612:{h:r`$x,\ y$ 중 어느 문자로 나누어야 경우가 적을까요?
+각 경우 $x$는 몇까지 될 수 있을까요?`,
+p:r`$2x+5y\le17$
+$x,\ y$는 자연수
+구하는 것: 순서쌍의 개수`,
+d:r`① 계수가 큰 $y$로 경우 나누기
+② 각 경우 $x$의 개수 세기`,
+s:r`ⅰ) $y=1$ : $2x\le12$ → $6$개
+ⅱ) $y=2$ : $2x\le7$ → $3$개
+ⅲ) $y=3$ : $2x\le2$ → $1$개
+$$\therefore\ 6+3+1=10$$`,
+k:r`**계수가 큰 문자**로 경우를 나눈다.`,a:r`⑤ $10$`},
+613:{h:r`'적어도 하나'가 홀수가 아닌 경우는 어떤 경우일까요?`,
+p:r`서로 다른 주사위 3개
+적어도 1개가 홀수
+구하는 것: 경우의 수`,
+d:r`① 전체 경우의 수
+② 모두 짝수인 경우
+③ 전체에서 빼기`,
+s:r`(적어도 하나 홀수) $=$ 전체 $-$ (모두 짝수)
+@A«전체~6^3|−|모두<br>짝수~3^3»
+$$216-27=189$$`,
+k:r`**'적어도'** → 전체에서 반대를 뺀다.`,a:r`⑤ $189$`},
+614:{h:r`두 눈의 합은 몇부터 몇까지 될 수 있을까요?
+그중 소수는 무엇일까요?`,
+p:r`서로 다른 주사위 2개
+눈의 합이 소수
+구하는 것: 경우의 수`,
+d:r`① 합이 될 수 있는 소수 찾기
+② 합마다 경우 세기
+③ 모두 더하기`,
+s:r`합은 $2$ ~ $12$ 이므로
+소수는 $2,\ 3,\ 5,\ 7,\ 11$
+합이 $2$ : $1$가지
+합이 $3$ : $2$가지
+합이 $5$ : $4$가지
+합이 $7$ : $6$가지
+합이 $11$ : $2$가지
+$$\therefore\ 1+2+4+6+2=15$$`,
+k:r`**합**으로 경우를 나눠 더한다.`,a:r`④ $15$`},
+615:{h:r`$4$의 배수와 $5$의 배수를 그냥 더하면 두 번 세는 수는 없을까요?`,
+p:r`1부터 100까지의 자연수
+4 또는 5로 나누어떨어지는 수
+구하는 것: 개수`,
+d:r`① 4의 배수 세기
+② 5의 배수 세기
+③ 겹치는 20의 배수 빼기`,
+s:r`@A«4의<br>배수~25|+|5의<br>배수~20|−|20의<br>배수~5»
+$$25+20-5=40$$`,
+c:r`$20,\ 40,\ \cdots$ 은 두 번 세어지므로 한 번 빼요.`,
+k:r`**'또는'** → 더하고, 겹치는 것은 뺀다.`,a:r`$40$`},
+616:{h:r`**교재 오타!** 이차방정식 → 이차함수
+$x$축과 적어도 한 점에서 만나려면 $D$의 부호는 어때야 할까요?
+$a,\ b$ 중 무엇을 기준으로 세면 좋을까요?`,
+p:r`주사위를 던져 나온 수 a·b
+이차함수의 식: $y=x^2+ax+2b$
+x축과 적어도 한 점에서 만남
+구하는 것: 순서쌍의 개수`,
+d:r`① 판별식 $D\ge0$ 세우기
+② $a$의 값마다 가능한 $b$ 세기`,
+s:r`$$D=a^2-8b\ge0$$
+$$a^2\ge8b$$
+ⅰ) $a=1,\ 2$ : 없음
+ⅱ) $a=3$ : $b=1$ → $1$개
+ⅲ) $a=4$ : $b=1,\ 2$ → $2$개
+ⅳ) $a=5$ : $b=1,\ 2,\ 3$ → $3$개
+ⅴ) $a=6$ : $b=1,\ 2,\ 3,\ 4$ → $4$개
+$$\therefore\ 1+2+3+4=10$$`,
+c:r`**적어도 한 점**이므로 접하는 $D=0$ 도 포함해요.`,
+k:r`$x$축과 만나면 **$D\ge0$**, 그다음 표처럼 차례로 센다.`,a:r`③ $10$`},
+617:{h:r`중근을 가질 조건은 무엇일까요?
+$b$의 값을 정하면 $ac$는 얼마가 되어야 할까요?`,
+p:r`주사위의 눈 a·b·c
+이차방정식: $ax^2+2bx+c=0$
+중근
+구하는 것: 경우의 수`,
+d:r`① $\dfrac D4=0$ 세우기
+② $b$의 값마다 $ac=b^2$ 인 $(a,\ c)$ 세기`,
+s:r`$$\dfrac D4=b^2-ac=0\ \Rightarrow\ ac=b^2$$
+$b=1$ : $(1,1)$ → $1$개
+$b=2$ : $(1,4),\ (2,2),\ (4,1)$ → $3$개
+$b=3$ : $(3,3)$ → $1$개
+$b=4$ : $(4,4)$ → $1$개
+$b=5$ : $(5,5)$ → $1$개
+$b=6$ : $(6,6)$ → $1$개
+$$\therefore\ 1+3+1+1+1+1=8$$`,
+c:r`$a,\ c$는 주사위의 눈이므로 $6$ 이하예요.
+$b=3$ 일 때 $(1,9)$ 는 안 돼요.`,
+k:r`일차항이 $2bx$ 이면 **$\dfrac D4$** 를 쓴다.`,a:r`④ $8$`},
+618:{h:r`A가 가져갈 수 있는 선물은 몇 가지일까요?
+A가 B의 선물을 가져갔다면 B, C, D는 어떻게 될까요?`,
+p:r`A·B·C·D 네 사람의 선물
+모두 다른 사람의 선물을 집음
+구하는 것: 경우의 수`,
+d:r`① A가 B의 것을 집는 경우를 수형도로 세기
+② C·D의 것을 집는 경우도 같음`,
+s:r`각자의 선물을 $a,\ b,\ c,\ d$ 라 해요.
+A가 $b$를 집는 경우를 수형도로 그려요.
+@H«tree4»
+A가 $c,\ d$를 집는 경우도 $3$가지씩이에요.
+$$\therefore\ 3\times3=9$$`,
+k:r`모두 남의 것 → 수형도. $3$명이면 **$2$** · $4$명이면 **$9$** · $5$명이면 **$44$** 는 기억!`,a:r`$9$`},
+619:{h:r`A가 B의 모자를 가져갔을 때, B가 A의 모자를 가져가는지에 따라 무엇이 달라질까요?`,
+p:r`5명이 모자를 다시 가져감
+모두 다른 학생의 모자
+구하는 것: 경우의 수`,
+d:r`① A가 B의 모자를 가져간 경우 생각하기
+② B가 A의 것 / 다른 것으로 나누기
+③ 4배 하기`,
+s:r`각자의 모자를 $a,\ b,\ c,\ d,\ e$ 라 해요.
+A가 $b$를 가져간 경우
+ⅰ) B가 $a$를 가져갈 때
+C·D·E $3$명이 모두 남의 것 : $2$가지
+ⅱ) B가 $a$가 아닌 것을 가져갈 때
+B는 $a$를 자기 것처럼 생각하면
+$4$명이 모두 남의 것 : $9$가지
+A가 $c,\ d,\ e$를 가져가도 같아요.
+@A«A가 가져갈<br>모자~4|×|(|B가 a~2|+|B가 a가<br>아님~9|)»
+$$4\times11=44$$`,
+k:r`$3$명이면 **$2$** · $4$명이면 **$9$** · $5$명이면 **$44$**`,a:r`⑤ $44$`},
+620:{h:r`자기 카드를 받는 한 명을 먼저 정하면, 남은 $4$명은 어떻게 받아야 할까요?`,
+p:r`5명의 이름 카드 5장
+(1) 자기 카드를 받는 1명 고르기
+(2) 나머지 4명이 자기 카드를 못 받음
+(3) 1명만 자기 카드를 받음`,
+d:r`① 자기 카드를 받을 1명 고르기
+② 나머지 4명이 모두 남의 카드
+③ 곱하기`,
+s:r`(1) $5$명 중 $1$명 고르기 : $ {}_5\mathrm{C}_1=5$
+(2) $4$명이 모두 남의 카드 : $9$가지
+(3)
+@A«자기 카드<br>받는 1명~5|×|나머지 4명은<br>모두 남의 것~9»
+$$5\times9=45$$`,
+c:r`나머지 $4$명을 $4!$로 세면 안 돼요.
+자기 카드를 받는 사람이 더 생겨요.`,
+k:r`**몇 명만 자기 것** → 그 사람 고르기 $\times$ 나머지 교란`,a:r`(1) $5$ (2) $9$ (3) $45$`},
+621:{h:r`상의, 바지, 신발을 고르는 일은 동시에 일어나나요?`,
+p:r`상의 4종류
+바지 3종류
+신발 2종류
+구하는 것: 착용하는 경우의 수`,
+d:r`① 각각 하나씩 고르기
+② 곱의 법칙`,
+s:r`@A«상의~4|×|바지~3|×|신발~2»
+$$4\times3\times2=24$$`,
+k:r`**잇달아(동시에)** 일어나면 곱한다.`,a:r`$24$`},
+622:{h:r`전개한 항 하나는 각 괄호에서 무엇을 뽑아 만들까요?
+$a$를 포함하려면 첫 번째 괄호에서 고를 것은 몇 개일까요?`,
+p:r`$(a+b)(p+q+r)(x+y+z)$ 전개
+(1) 모든 항의 개수
+(2) a를 포함한 항
+(3) p를 포함하지 않는 항`,
+d:r`① 괄호마다 고를 수 있는 문자 수 세기
+② 곱하기`,
+s:r`(1)
+@A«첫 괄호~2|×|둘째<br>괄호~3|×|셋째<br>괄호~3»
+$$=18$$
+(2) 첫 괄호는 $a$ 하나
+$$1\times3\times3=9$$
+(3) 둘째 괄호는 $q,\ r$ 두 개
+$$2\times2\times3=12$$`,
+k:r`항의 개수 = **괄호마다 고르는 수**의 곱`,a:r`(1) $18$ (2) $9$ (3) $12$`},
+623:{h:r`A에서 D로 가려면 처음에 어디로 갈 수 있을까요?
+B에서 C로 바로 가는 길이 있나요?`,
+p:r`네 지점 A·B·C·D의 도로망
+같은 지점을 두 번 지나지 않음
+구하는 것: A에서 D로 가는 경우의 수`,
+d:r`① 거치는 지점으로 경우 나누기
+② 구간마다 곱하고 경우끼리 더하기`,
+s:r`@H«r623»
+ⅰ) A → D : $1$가지
+ⅱ) A → B → D
+@A«A→B~1|×|B→D~3»
+$$=3$$
+ⅲ) A → C → D
+@A«A→C~2|×|C→D~1»
+$$=2$$
+$$\therefore\ 1+3+2=6$$`,
+k:r`**이어 가면 곱**, **다른 길이면 합**`,a:r`① $6$`},
+624:{h:r`위쪽과 아래쪽을 잇는 선분은 몇 번 지날 수 있을까요?
+꽃잎 $3$개를 그리는 순서와 방향은 각각 몇 가지일까요?`,
+p:r`A에서 시작
+펜을 떼지 않고 한 번에 그리기
+구하는 것: 방법의 수`,
+d:r`① 위 꽃잎 3개를 모두 그리기
+② 선분을 따라 내려가기
+③ 아래 꽃잎 3개 그리기`,
+s:r`@H«flower»
+선분은 한 번만 지나므로
+위 꽃잎을 **모두** 그리고 내려가야 해요.
+@A«위 꽃잎<br>순서~3!|×|각 꽃잎<br>방향~2^3|×|아래 꽃잎<br>순서~3!|×|각 꽃잎<br>방향~2^3»
+$$48\times48=2304$$`,
+c:r`꽃잎 하나는 왼쪽·오른쪽 **두 방향**으로 그릴 수 있어요.`,
+k:r`**돌아올 수 없는 선**을 먼저 찾고, 순서 $\times$ 방향`,a:r`⑤ $2304$`},
+625:{h:r`$100$을 소인수분해하면 어떻게 될까요?
+약수 하나는 소수를 몇 번씩 곱해서 만들까요?`,
+p:r`100의 양의 약수
+개수 a
+총합 b
+구하는 것: $a+b$`,
+d:r`① 소인수분해
+② 개수: (지수$+1$)의 곱
+③ 총합: 거듭제곱의 합의 곱`,
+s:r`$$100=2^2\times5^2$$
+@A«2를 0–2번~3|×|5를 0–2번~3»
+$$a=9$$
+$$b=(1+2+2^2)(1+5+5^2)$$
+$$=7\times31=217$$
+$$\therefore\ a+b=226$$`,
+k:r`$p^mq^n$ 의 약수 : 개수 **$(m+1)(n+1)$**`,a:r`① $226$`},
+626:{h:r`두 수의 공약수는 어떤 수의 약수와 같을까요?`,
+p:r`120과 180
+구하는 것: 양의 공약수의 개수`,
+d:r`① 최대공약수 구하기
+② 최대공약수의 약수 개수 세기`,
+s:r`공약수는 **최대공약수의 약수**예요.
+$$120=2^3\cdot3\cdot5,\quad180=2^2\cdot3^2\cdot5$$
+$$G=2^2\cdot3\cdot5=60$$
+$$(2+1)(1+1)(1+1)=12$$`,
+k:r`공약수의 개수 = **최대공약수의 약수 개수**`,a:r`③ $12$`},
+627:{h:r`곱이 짝수가 아닌 경우는 세 눈이 어떤 경우일까요?`,
+p:r`서로 다른 주사위 A·B·C
+눈의 곱이 짝수
+구하는 것: 경우의 수`,
+d:r`① 전체
+② 곱이 홀수 (모두 홀수)
+③ 빼기`,
+s:r`@A«전체~6^3|−|모두<br>홀수~3^3»
+$$216-27=189$$`,
+k:r`**곱이 짝수** = 전체 $-$ 모두 홀수`,a:r`⑤ $189$`},
+628:{h:r`추 하나를 두고 할 수 있는 선택은 몇 가지일까요?
+서로 다른 조합이 같은 무게가 될 수 있을까요?`,
+p:r`1g·5g·25g·125g 추 각 1개
+0g 제외
+구하는 것: 잴 수 있는 무게의 수`,
+d:r`① 추마다 사용 / 사용 안 함
+② 모두 안 쓰는 경우 빼기`,
+s:r`추마다 쓴다 / 안 쓴다 $2$가지
+@A«1g~2|×|5g~2|×|25g~2|×|125g~2|−|0g~1»
+$$16-1=15$$
+작은 추를 모두 합해도 다음 추보다 가벼워서
+같은 무게가 생기지 않아요.
+($1+5+25=31<125$)`,
+k:r`**쓴다 / 안 쓴다** → $2^n-1$`,a:r`④ $15$`},
+629:{h:r`각 자리에 올 수 있는 숫자를 각각 적어 볼까요?
+백의 자리에 $0$이 올 수 있나요?`,
+p:r`세 자리 자연수
+백의 자리 짝수
+십의 자리 홀수
+일의 자리 소수
+구하는 것: 개수`,
+d:r`① 자리마다 가능한 숫자 세기
+② 곱하기`,
+s:r`백의 자리 : $2,\ 4,\ 6,\ 8$
+십의 자리 : $1,\ 3,\ 5,\ 7,\ 9$
+일의 자리 : $2,\ 3,\ 5,\ 7$
+@A«백~4|×|십~5|×|일~4»
+$$=80$$`,
+c:r`백의 자리에는 $0$이 올 수 없어요.`,
+k:r`자리마다 가능한 수를 세어 **곱한다**.`,a:r`⑤ $80$`},
+630:{h:r`제한이 있는 자리는 어디일까요?
+백의 자리가 홀수일 때와 짝수일 때 일의 자리 선택이 같을까요?`,
+p:r`100부터 500까지의 홀수
+각 자리 숫자가 모두 다름
+구하는 것: 개수`,
+d:r`① 백의 자리 홀수 / 짝수로 나누기
+② 일의 자리 → 십의 자리 순서로 고르기`,
+s:r`$500$은 홀수가 아니므로 백의 자리는 $1$ ~ $4$
+ⅰ) 백의 자리가 $1,\ 3$ 일 때
+@A«백~2|×|일: 남은<br>홀수~4|×|십~8»
+$$=64$$
+ⅱ) 백의 자리가 $2,\ 4$ 일 때
+@A«백~2|×|일: 홀수~5|×|십~8»
+$$=80$$
+$$\therefore\ 64+80=144$$`,
+k:r`**제한 있는 자리 먼저**, 겹침이 생기면 경우를 나눈다.`,a:r`⑤ $144$`},
+631:{h:r`$10$원짜리를 $4$개 모두 써도 $100$원짜리 $1$개와 같아질 수 있을까요?
+동전 $4$개로 정할 수 있는 개수는 몇 가지일까요?`,
+p:r`10원 4개
+100원 3개
+1000원 1장
+0원 제외
+구하는 것: 지불 방법의 수`,
+d:r`① 종류마다 0개부터 세기
+② 곱하고 0원 빼기`,
+s:r`@A«10원<br>0–4개~5|×|100원<br>0–3개~4|×|1000원<br>0–1장~2|−|0원~1»
+$$40-1=39$$`,
+c:r`**$0$개**를 쓰는 것도 한 가지예요.`,
+k:r`지불 방법 : **(개수$+1$)의 곱 $-1$**`,a:r`② $39$`},
+632:{h:r`지폐의 '장수'를 다르게 고르면 지불 방법은 다를까요, 같을까요?`,
+p:r`10000원 2장
+5000원 3장
+1000원 4장
+0원 제외
+구하는 것: 지불 방법의 수`,
+d:r`① 종류마다 0장부터 세기
+② 곱하고 0원 빼기`,
+s:r`@A«10000원~3|×|5000원~4|×|1000원~5|−|0원~1»
+$$60-1=59$$`,
+c:r`**방법**의 수는 금액이 같아도 지폐 구성이 다르면 따로 세요.`,
+k:r`지불 **방법** : (장수$+1$)의 곱 $-1$`,a:r`⑤ $59$`},
+633:{h:r`같은 금액을 만드는 방법이 두 가지 이상 생기지 않나요?
+큰 돈을 무엇으로 바꾸면 좋을까요?`,
+p:r`1000원 4장
+5000원 2장
+10000원 3장
+0원 제외
+구하는 것: 지불 금액의 수`,
+d:r`① 10000원을 5000원 2장으로 바꾸기
+② 바꾼 장수로 세기`,
+s:r`$5000$원 $2$장 $=10000$원 → 금액이 겹쳐요.
+$10000$원 $3$장 $=5000$원 $6$장
+→ $5000$원 $8$장, $1000$원 $4$장
+($1000$원 $4$장은 $5000$원이 안 되므로 그대로)
+@A«5000원<br>0–8장~9|×|1000원<br>0–4장~5|−|0원~1»
+$$45-1=44$$`,
+c:r`그대로 $3\times5\times4-1$ 로 세면
+같은 금액을 여러 번 세게 돼요.`,
+k:r`지불 **금액** : 겹치면 **큰 돈을 작은 돈으로** 바꾼다.`,a:r`④ $44$`},
+634:{h:r`지불 '방법'의 수와 '금액'의 수는 무엇이 다를까요?
+금액을 셀 때 큰 동전을 어떻게 바꿀까요?`,
+p:r`50원 3개
+100원 4개
+500원 2개
+지불 방법의 수 m, 금액의 수 n
+구하는 것: $m+n$`,
+d:r`① 방법의 수 $m$
+② 큰 동전을 50원으로 바꿔 금액의 수 $n$`,
+s:r`@A«50원~4|×|100원~5|×|500원~3|−|0원~1»
+$$m=59$$
+금액은 겹치므로 모두 $50$원으로 바꿔요.
+$100$원 $4$개 → $50$원 $8$개
+$500$원 $2$개 → $50$원 $20$개
+($50$원 $3$개로 $100$원을 만들 수 있어 빈틈이 없어요.)
+$50$원 $31$개이므로 $n=31$
+$$\therefore\ m+n=90$$`,
+k:r`**방법**은 그대로 곱, **금액**은 작은 돈으로 바꾸기`,a:r`① $90$`},
+635:{h:r`가장 많은 영역과 이웃한 곳은 어디일까요?
+A와 C가 같은 색일 때와 다른 색일 때 D는 어떻게 달라질까요?`,
+p:r`5개 영역의 지도, 4가지 색
+이웃한 영역은 다른 색
+구하는 것: 칠하는 경우의 수`,
+d:r`① E부터 칠하기
+② A → B 칠하기
+③ C가 A와 같은 색 / 다른 색`,
+s:r`@H«m635»
+E는 모두와 이웃하므로 먼저 칠해요. : $4$가지
+ⅰ) A·C가 같은 색
+@A«E~4|×|A~3|×|B~2|×|C : A와<br>같은 색~1|×|D : E·A색<br>빼고~2»
+$$=48$$
+ⅱ) A·C가 다른 색
+@A«E~4|×|A~3|×|B~2|×|C : E·A·B색<br>빼고~1|×|D : E·A·C색<br>빼고~1»
+$$=24$$
+$$\therefore\ 48+24=72$$`,
+k:r`**가장 많이 이웃한 곳**부터, 마주 보는 곳은 같다/다르다`,a:r`$72$`},
+636:{h:r`가장 많은 영역과 이웃한 곳부터 칠해 볼까요?
+D는 어느 영역들과 이웃할까요?`,
+p:r`4개 영역 A·B·C·D, 4가지 색
+이웃한 영역은 다른 색
+구하는 것: 칠하는 방법의 수`,
+d:r`① C와 B부터 칠하기
+② A·D 칠하기`,
+s:r`@H«m636»
+C·B는 각각 $3$곳과 이웃해요.
+@A«C~4|×|B : C색<br>빼고~3|×|A : C·B색<br>빼고~2|×|D : C·B색<br>빼고~2»
+$$4\times3\times2\times2=48$$`,
+c:r`A와 D는 서로 이웃하지 않아서
+**같은 색**이어도 돼요.`,
+k:r`**이웃이 많은 영역**부터 칠한다.`,a:r`$48$`},
+637:{h:r`가운데 원은 색을 칠하는 영역일까요? (A, B, C, D만 칠해요.)
+A와 C가 같은 색일 때와 다른 색일 때를 비교해 볼까요?`,
+p:r`네 영역 A·B·C·D, 4가지 색
+이웃한 영역은 다른 색
+구하는 것: 칠하는 경우의 수`,
+d:r`① A → B 칠하기
+② C가 A와 같은 색 / 다른 색
+③ D 칠하기`,
+s:r`@H«m637»
+A-B-C-D가 고리 모양으로 이웃해요.
+ⅰ) A·C가 같은 색
+@A«A~4|×|B~3|×|C : A와<br>같은 색~1|×|D : A색<br>빼고~3»
+$$=36$$
+ⅱ) A·C가 다른 색
+@A«A~4|×|B~3|×|C : A·B색<br>빼고~2|×|D : A·C색<br>빼고~2»
+$$=48$$
+$$\therefore\ 36+48=84$$`,
+c:r`원을 사이에 두고 A와 C·B와 D는 이웃하지 않아요.`,
+k:r`마주 보는 두 영역의 색이 **같다 / 다르다**`,a:r`$84$`},
+638:{h:r`C는 어느 영역들과 이웃할까요?
+서로 이웃하지 않는 두 영역 중 색이 같을 수 있는 것은 어디일까요?`,
+p:r`5개 영역 A~E, 5가지 색
+이웃한 영역은 다른 색
+구하는 것: 칠하는 경우의 수`,
+d:r`① C → A → B 칠하기
+② E가 A와 같은 색 / 다른 색
+③ D 칠하기`,
+s:r`@H«m638»
+C·A·B는 서로 모두 이웃해요.
+@A«C~5|×|A~4|×|B~3»
+$$=60$$
+ⅰ) E가 A와 같은 색
+D : C·A색 빼고 $3$가지
+$$60\times1\times3=180$$
+ⅱ) E가 A와 다른 색
+E : C·B·A색 빼고 $2$가지
+D : C·A·E색 빼고 $2$가지
+$$60\times2\times2=240$$
+$$\therefore\ 180+240=420$$`,
+k:r`서로 다 이웃한 곳 먼저, **이웃하지 않는 두 곳**으로 경우 나누기`,a:r`③ $420$`},
+639:{h:r`사각형 안의 네 삼각형은 어떤 모양으로 이웃할까요?
+지붕 삼각형은 몇 곳과 이웃할까요?`,
+p:r`5개 영역, 3가지 색
+이웃한 영역은 다른 색
+구하는 것: 칠하는 방법의 수`,
+d:r`① 안쪽 4개의 삼각형을 고리로 칠하기
+② 마주 보는 색이 같다 / 다르다
+③ 지붕 칠하기`,
+s:r`@H«house»
+①·②·③·④ 는 고리 모양이에요.
+ⅰ) ①·③ 이 같은 색
+@A«①~3|×|②~2|×|③~1|×|④ : ①색<br>빼고~2»
+$$=12$$
+ⅱ) ①·③ 이 다른 색
+@A«①~3|×|②~2|×|③ : ①·②색<br>빼고~1|×|④ : ①·③색<br>빼고~1»
+$$=6$$
+지붕 ⑤ 는 ① 하고만 이웃 : $2$가지
+$$\therefore\ (12+6)\times2=36$$`,
+k:r`고리 모양은 **마주 보는 색**으로 경우 나누기`,a:r`$36$`},
+640:{h:r`$a+b+ab$의 홀짝은 $a,\ b$의 홀짝에 따라 어떻게 될까요?
+전부 짝수가 되는 경우만 세는 것은 어떨까요?`,
+p:r`1~9 카드에서 2장을 차례로 뽑음
+다시 넣지 않음
+a+b+ab가 홀수
+구하는 것: 경우의 수`,
+d:r`① 홀짝 4가지 경우 확인
+② 홀수가 되는 경우 세기`,
+s:r`홀수 $5$장, 짝수 $4$장
+(짝, 짝) → 짝
+(홀, 짝), (짝, 홀), (홀, 홀) → 홀
+@A«전체~9\times8|−|(짝·짝)~4\times3»
+$$72-12=60$$`,
+c:r`카드를 다시 넣지 않으므로 (짝, 짝)은 $4\times3$ 이에요.`,
+k:r`$a+b+ab=(a+1)(b+1)-1$ → **둘 다 짝수**일 때만 짝수`,a:r`$60$`},
+641:{h:r`$a,\ b,\ c$ 중 홀수가 몇 개일 때 식의 값이 홀수가 될까요?`,
+p:r`주사위의 눈 a·b·c
+abc+a+b+c가 홀수
+구하는 것: 경우의 수`,
+d:r`① 홀수의 개수(0~3)로 경우 나누기
+② 홀짝 확인
+③ 해당하는 경우 세기`,
+s:r`ⅰ) 홀 $0$개 : 짝$+$짝 $=$ 짝
+ⅱ) 홀 $1$개 : 짝$+$홀 $=$ **홀**
+ⅲ) 홀 $2$개 : 짝$+$짝 $=$ 짝
+ⅳ) 홀 $3$개 : 홀$+$홀 $=$ 짝
+(앞은 $abc$, 뒤는 $a+b+c$)
+@A«홀수가 될<br>자리~3|×|홀수~3|×|짝수~3^2»
+$$=81$$`,
+k:r`홀짝 문제는 **홀수의 개수**로 나눈다.`,a:r`④ $81$`},
+642:{h:r`B와 C 사이에 도로를 $x$개 놓으면 길은 몇 종류가 될까요?`,
+p:r`네 지점의 도로망
+B와 C 사이에 도로 추가
+A에서 D로 가는 경우 77가지
+구하는 것: 추가할 도로 수`,
+d:r`① 추가 도로를 $x$개로 놓기
+② 4가지 길의 경우의 수 더하기
+③ 합이 $77$`,
+s:r`@H«r642»
+추가하는 도로를 $x$개라 해요.
+A → B → D : $2\times3=6$
+A → C → D : $3\times2=6$
+A → B → C → D : $2\times x\times2=4x$
+A → C → B → D : $3\times x\times3=9x$
+$$13x+12=77$$
+$$\therefore\ x=5$$`,
+k:r`**지나는 순서**마다 나눠 곱하고 더한다.`,a:r`④ $5$`},
+643:{h:r`A에서 D까지 가는 길의 순서는 몇 종류일까요?
+B에서 C로 가는 것과 C에서 B로 가는 것도 생각했나요?`,
+p:r`네 도시 A·B·C·D의 도로망
+같은 지점은 한 번만
+구하는 것: A에서 D로 가는 방법의 수`,
+d:r`① 거치는 순서 4가지
+② 곱하고 더하기`,
+s:r`@H«r643»
+A → B → D : $3\times2=6$
+A → C → D : $2\times3=6$
+A → B → C → D : $3\times2\times3=18$
+A → C → B → D : $2\times2\times2=8$
+$$\therefore\ 6+6+18+8=38$$`,
+k:r`**지나는 순서**마다 곱의 법칙, 마지막에 합의 법칙`,a:r`⑤ $38$`},
+644:{h:r`A에서 C까지 바로 가는 길 말고, 어느 지점을 거칠 수 있을까요?
+D와 E는 서로 이어져 있나요?`,
+p:r`다섯 지점 A~E의 도로망
+같은 지점은 한 번만
+구하는 것: A에서 C로 가는 방법의 수`,
+d:r`① 거치는 지점으로 경우 나누기
+② 각각 곱하고 더하기`,
+s:r`@H«r644»
+A → C : $1$
+A → B → C : $2\times3=6$
+A → D → C : $1\times2=2$
+A → E → C : $1\times1=1$
+A → D → E → C : $1\times1\times1=1$
+A → E → D → C : $1\times1\times2=2$
+$$\therefore\ 1+6+2+1+1+2=13$$`,
+c:r`D-E 도로를 지나는 길 $2$종류를 빠뜨리기 쉬워요.`,
+k:r`**처음 가는 지점**으로 나누면 빠짐없이 셀 수 있다.`,a:r`② $13$`},
+645:{h:r`두 주제를 고르는 방법은 몇 가지일까요?`,
+p:r`주제 A 3장
+주제 B 4장
+주제 C 5장
+서로 다른 두 주제에서 1장씩
+구하는 것: 경우의 수`,
+d:r`① 두 주제 고르기
+② 각각 곱하고 더하기`,
+s:r`ⅰ) A·B : $3\times4=12$
+ⅱ) B·C : $4\times5=20$
+ⅲ) C·A : $5\times3=15$
+$$\therefore\ 12+20+15=47$$`,
+k:r`주제를 고른 뒤 **곱하고**, 경우끼리 **더한다**.`,a:r`⑤ $47$`},
+646:{h:r`맨 위와 맨 아래의 색이 같으면 안 돼요.
+먼저 조건 없이 위에서부터 칠하면 몇 가지일까요?
+그중 빼야 하는 것은 무엇일까요?`,
+p:r`사다리꼴 5개, 3가지 색
+이웃한 것은 다른 색
+맨 위와 맨 아래도 다른 색
+구하는 것: 방법의 수`,
+d:r`① 맨 위 · 맨 아래 색 먼저 정하기
+② 가운데 3칸을 조건에 맞게 세기
+③ 곱하기`,
+s:r`@H«trap»
+맨 위·맨 아래를 $1$번, $5$번 칸이라 해요.
+@A«1번~3|×|5번 : 1번과<br>다른 색~2»
+$$=6$$
+$1$번 = 빨, $5$번 = 노 일 때 $2,3,4$번
+빨 ― (노, 빨, 파) ― 노
+빨 ― (노, 파, 빨) ― 노
+빨 ― (파, 빨, 파) ― 노
+빨 ― (파, 노, 빨) ― 노
+빨 ― (파, 노, 파) ― 노
+$5$가지
+$$\therefore\ 6\times5=30$$`,
+k:r`**양 끝을 먼저** 정하고 사이는 수형도로`,a:r`$30$`},
+647:{h:r`A에 장미를 꽂았다면 B에는 어떤 꽃을 꽂을 수 있을까요?
+두 종류에서 합하여 $9$송이를 고를 때 한쪽 개수를 정하면?`,
+p:r`장미 8, 카네이션 6, 백합 8
+A에 1송이
+B에는 A와 다른 종류로 9송이
+구하는 것: 고르는 경우의 수`,
+d:r`① A의 꽃 종류로 나누기
+② 남은 두 종류로 9송이 만들기`,
+s:r`ⅰ) A에 장미
+카(0~6) $+$ 백(0~8) $=9$
+카네이션 $1$ ~ $6$송이 → $6$가지
+ⅱ) A에 카네이션
+장(0~8) $+$ 백(0~8) $=9$
+장미 $1$ ~ $8$송이 → $8$가지
+ⅲ) A에 백합
+장(0~8) $+$ 카(0~6) $=9$
+카네이션 $1$ ~ $6$송이 → $6$가지
+$$\therefore\ 6+8+6=20$$`,
+c:r`같은 종류는 구분하지 않으므로 **송이 수**만 세요.`,
+k:r`A의 종류로 나누고, B는 **한 종류의 개수**만 정하면 끝`,a:r`$20$`},
+648:{h:r`가장 큰 숫자가 나머지 두 숫자의 합이에요.
+세 숫자의 묶음을 먼저 찾아볼까요?
+$0$이 들어가면 무엇이 달라질까요?`,
+p:r`세 자리 자연수
+한 자리 수 = 나머지 두 자리의 합
+구하는 것: 개수`,
+d:r`① 큰 수 = 두 수의 합인 숫자 묶음 찾기
+② 0 포함 / 두 수가 같음 / 모두 다름
+③ 자리에 배열하기`,
+s:r`ⅰ) $0$이 있을 때 : $(k,\ k,\ 0)$, $k=1$ ~ $9$
+배열은 $kk0,\ k0k$ → $9\times2=18$
+ⅱ) 두 수가 같을 때 : $(2k,\ k,\ k)$
+$(2,1,1),\ (4,2,2),\ (6,3,3),\ (8,4,4)$
+$4\times3=12$
+ⅲ) 세 수가 모두 다를 때
+큰 수 $3$ : $1$묶음
+큰 수 $4$ : $1$묶음
+큰 수 $5,\ 6$ : $2$묶음씩
+큰 수 $7,\ 8$ : $3$묶음씩
+큰 수 $9$ : $4$묶음
+$16\times3!=96$
+$$\therefore\ 18+12+96=126$$`,
+c:r`$0$은 백의 자리에 올 수 없어요.`,
+k:r`숫자 **묶음**을 먼저 찾고, 그다음 **배열**`,a:r`⑤ $126$`},
+649:{h:r`곱이 $4$의 배수가 되려면 $2$가 몇 번 곱해져야 할까요?
+$4$의 배수가 아닌 경우를 세는 것은 어떨까요?`,
+p:r`서로 다른 주사위 2개
+눈의 곱이 4의 배수
+구하는 것: 경우의 수`,
+d:r`① 둘 다 홀수
+② 하나는 홀수, 하나는 2 또는 6
+③ 전체에서 빼기`,
+s:r`$4$의 배수가 **아닌** 경우를 세요.
+ⅰ) 둘 다 홀수 : $3\times3=9$
+ⅱ) 하나 홀수, 하나는 $2,\ 6$
+@A«홀수<br>자리~2|×|홀수~3|×|2·6~2»
+$$=12$$
+$$\therefore\ 36-(9+12)=15$$`,
+c:r`$4$는 혼자서 $4$의 배수라서 ⅱ)에 넣지 않아요.`,
+k:r`**$2$의 개수**로 판단하고, 반대를 빼면 빠르다.`,a:r`③ $15$`},
+650:{h:r`가장 긴 변 $a$의 값의 범위를 구할 수 있을까요?
+삼각형이 되는 조건은 무엇일까요?`,
+p:r`삼각형의 세 변 a≥b≥c
+$a+b+c=20$
+구하는 것: 순서쌍의 개수`,
+d:r`① 가장 긴 변 $a$의 범위
+② $a$마다 $(b,\ c)$ 세기`,
+s:r`삼각형 조건 $a<b+c=20-a$ → $a<10$
+$a$가 가장 크므로 $3a\ge20$ → $a\ge7$
+ⅰ) $a=7$ : $b+c=13$
+$(7,6)$ → $1$개
+ⅱ) $a=8$ : $b+c=12$
+$(8,4),\ (7,5),\ (6,6)$ → $3$개
+ⅲ) $a=9$ : $b+c=11$
+$(9,2),\ (8,3),\ (7,4),\ (6,5)$ → $4$개
+$$\therefore\ 1+3+4=8$$`,
+c:r`$b\le a$ 이고 $c\le b$ 인 것만 세요.`,
+k:r`**가장 긴 변**의 범위부터: (긴 변) $<$ (나머지의 합)`,a:r`$8$`},
+651:{h:r`'버거만 같다'와 '음료수만 같다'를 따로 세면 어떨까요?
+B는 A와 다른 것을 몇 가지 고를 수 있을까요?`,
+p:r`버거 4종류, 음료수 3종류
+A·B가 하나씩 선택
+둘 중 하나만 서로 같음
+구하는 것: 경우의 수`,
+d:r`① 버거만 같은 경우
+② 음료수만 같은 경우
+③ 더하기`,
+s:r`ⅰ) 버거만 같을 때
+@A«A의 주문~4\times3|×|B : 버거<br>같게~1|×|B : 음료<br>다르게~2»
+$$=24$$
+ⅱ) 음료수만 같을 때
+@A«A의 주문~4\times3|×|B : 버거<br>다르게~3|×|B : 음료<br>같게~1»
+$$=36$$
+$$\therefore\ 24+36=60$$`,
+k:r`**A를 먼저** 정하고, B를 조건에 맞게`,a:r`② $60$`},
+652:{h:r`$720$을 소인수분해해 볼까요?
+$a$가 $b$의 약수라면 각 소수의 지수는 어떤 관계일까요?`,
+p:r`(가) $ab=720$
+(나) a는 b의 약수
+구하는 것: 순서쌍의 개수`,
+d:r`① 720 소인수분해
+② 소수마다 a가 가질 지수 정하기
+③ 곱하기`,
+s:r`$$720=2^4\times3^2\times5$$
+$a$의 지수 $\le$ $b$의 지수이므로
+$a$는 각 지수의 **절반까지** 가져요.
+@A«2의 지수<br>0·1·2~3|×|3의 지수<br>0·1~2|×|5의 지수<br>0~1»
+$$=6$$`,
+c:r`$5$는 $1$개뿐이라 $b$가 가져가야 해요.`,
+k:r`**약수 관계**는 소인수의 지수로 비교한다.`,a:r`② $6$`},
+653:{h:r`'적어도 $3$명'은 몇 명인 경우들로 나눌까요?
+$5$명만 자기 카드를 받는 경우는 있을까요?`,
+p:r`6명의 이름 카드 6장
+적어도 3명이 자기 카드
+구하는 것: 경우의 수`,
+d:r`① 3명 / 4명 / 6명으로 나누기
+② 자기 카드 받는 사람 고르기
+③ 나머지는 모두 남의 것`,
+s:r`ⅰ) $3$명
+@A«3명<br>고르기~{}_6\mathrm{C}_3|×|나머지 3명<br>모두 남의 것~2»
+$$=40$$
+ⅱ) $4$명
+@A«4명<br>고르기~{}_6\mathrm{C}_4|×|나머지 2명<br>서로 바꾸기~1»
+$$=15$$
+ⅲ) $6$명 : $1$가지
+$$\therefore\ 40+15+1=56$$`,
+c:r`$5$명이 맞으면 남은 $1$명도 자기 카드라서
+**정확히 $5$명**인 경우는 없어요.`,
+k:r`**몇 명 고르기 $\times$ 나머지 교란**`,a:r`③ $56$`},
+654:{h:r`짝수가 되려면 어느 자리를 먼저 정해야 할까요?
+일의 자리가 $0$일 때와 아닐 때, 만의 자리 선택이 같을까요?`,
+p:r`$0,\ 1,\ 2,\ 3,\ 4,\ 5$ 중 서로 다른 5개
+다섯 자리 짝수
+구하는 것: 개수`,
+d:r`① 일의 자리 0
+② 일의 자리 2 또는 4
+③ 더하기`,
+s:r`ⅰ) 일의 자리가 $0$
+남은 $5$개로 네 자리 : $ {}_5\mathrm{P}_4=120$
+ⅱ) 일의 자리가 $2,\ 4$
+@A«일의<br>자리~2|×|만의 자리<br>(0 제외)~4|×|가운데<br>3자리~{}_4\mathrm{P}_3»
+$$2\times4\times24=192$$
+$$\therefore\ 120+192=312$$`,
+c:r`맨 앞자리에는 $0$이 올 수 없어요.`,
+k:r`짝수·$0$ → **일의 자리가 $0$인지** 먼저 나눈다.`,a:r`③ $312$`},
+655:{h:r`$20$의 약수이면서 $3$의 배수인 수가 있을까요?`,
+p:r`1~20의 공 20개
+20의 약수 또는 3의 배수
+구하는 것: 경우의 수`,
+d:r`① 20의 약수 세기
+② 3의 배수 세기
+③ 겹치는 수 확인`,
+s:r`$20$의 약수 : $1,\ 2,\ 4,\ 5,\ 10,\ 20$ → $6$개
+$3$의 배수 : $3,\ 6,\ 9,\ 12,\ 15,\ 18$ → $6$개
+겹치는 수는 없어요.
+$$\therefore\ 6+6=12$$`,
+k:r`**'또는'** → 겹치는 것이 있는지 확인하고 더한다.`,a:r`③ $12$`},
+656:{h:r`곱이 $15$의 배수가 되려면 어떤 눈이 꼭 나와야 할까요?
+'반대 경우'를 빼는 방법은 어떨까요?`,
+p:r`서로 다른 주사위 3개
+세 눈의 곱이 15의 배수
+구하는 것: 경우의 수`,
+d:r`① 5가 꼭 있어야 함
+② 3 또는 6이 꼭 있어야 함
+③ 전체에서 빼기`,
+s:r`$15=3\times5$ 이므로
+$5$가 있고, $3$ 또는 $6$도 있어야 해요.
+전체에서 '$5$ 없음 또는 $3,6$ 없음'을 빼요.
+@A«전체~6^3|−|(|5 없음~5^3|+|3·6 없음~4^3|−|둘 다 없음~3^3|)»
+$$216-(125+64-27)$$
+$$=216-162=54$$`,
+c:r`둘 다 없는 경우는 두 번 빠지므로 한 번 더해요.`,
+k:r`**'둘 다 있어야'** → 전체 $-$ (하나라도 없는 경우)`,a:r`$54$`},
+657:{h:r`두 수의 합이 짝수가 되려면 홀짝이 어떠해야 할까요?`,
+p:r`서로 다른 주사위 2개
+눈의 합이 짝수
+구하는 것: 경우의 수`,
+d:r`① 둘 다 홀수
+② 둘 다 짝수
+③ 더하기`,
+s:r`ⅰ) (홀, 홀) : $3\times3=9$
+ⅱ) (짝, 짝) : $3\times3=9$
+$$\therefore\ 9+9=18$$`,
+k:r`합이 짝수 = **홀짝이 같다**`,a:r`④ $18$`},
+};
+const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
+const CODES={"72d9f5b63995eb4df8bf88dd8c12f47289600b3c35513638e8dd20d731ae6888":"테스트","e49fb40e31c5e57e52ecd9c0c8a2ca4adf4edad4eadaca83cf8947fa1cb1eb63":"테스트","8a887ef6569ea64d6c47be254d04c354b814982f950bb571b9e2b8ecbcabe7b7":"테스트","360980cd80d1d043485f9aebfe9b3fa0b178b506be8cba249515bc286fd0ab43":"윈터A","62ddec5a9d691c19d15665faf2aa5f9ce9df0e96bdeaf19d86a83d73e93bf854":"윈터A","d2e4f9a6c4103f6609458cac402aeb26bab66123c3b25e336c7d13f95644d75e":"윈터A","3de0aadd85f0ef622cf79190b27a040e6d3010646047ec6e5192311b61273ae0":"윈터A","293d3fd4806e789739c95a72c87476b8e2fcb81f00c33f152f459cd4174c38bc":"윈터A","7ce04ba411c1396a9ee3313085759246a98010414d4ad5da454383169d2043ba":"윈터A","d4de1f0baed813a196394e95f42bdb4768a85092ed9ecd3e44c5fea74d3299a9":"윈터A","e6586a058520ded479b7def3d0e991be0106fb18466465f781c40ce2432c6a09":"윈터A","6db94536eb762792df06f84df717e94bbdc767e3ba24ab55db2e9277df10978f":"윈터A","31acea8ab66edf8af1ec49a644bbc35bad2793873877bbfccf9597fbe5343e70":"윈터A","aef640331d882fdc8b03c532c9a7584a1e9d9de289ac84faacf82e7433e56b25":"수금A","88227cae567bc066c25d3403ad5e356c1daf3e516256554ed59ce529f8ac520a":"수금A","f497542985b52802988186b5fa6ccc42a62ab764eb8cb8132cab03a4a1a5fab0":"수금A","b49615ffdb618ca731637d1d4523b837e2fdf4e901f29acf91fa0512f0ad5cc3":"수금A","a3a2af0b56e215dffb366ad107fa6f4d9146afeeee47fa2c350da6aa495acce0":"수금A","fcbb8672057df5c3818392b7ace76e95210b5acd851517b9e75f613a28829367":"수금A","48d9f3267c4c030115d82926fe464c484b74f7b310a7a7ecec8a1018d8fe44cf":"수금A","0586e33a18411b6d22608fb92bab3eae27b2e91f9718100c6c3a41edd36abfc8":"수금A","3b65d1550e224fdf0acc3edafc1ea7d8d9b18e1f06bbe4fb002b15cbdd59966e":"수금A","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
+function sec(){const t=Date.now(),a=Math.round((t-T0)/1000),b=Math.round((t-T1)/1000);T1=t;return a+"초_직전"+b+"초"}
+let T0=0,T1=0,me=null,quiet=false;
+function log(a,q){if(!me||quiet)return;const p=new URLSearchParams({"entry.994953491":me.c,"entry.783102880":me.n,"entry.316395085":a,"entry.314694437":String(q),"entry.369751908":me.p});
+try{fetch(FORM,{method:"POST",mode:"no-cors",body:p}).catch(()=>post2(p))}catch(e){post2(p)}}
+function post2(p){const f=document.createElement("form");f.method="POST";f.action=FORM;f.target="hf";p.forEach((v,k)=>{const i=document.createElement("input");i.type="hidden";i.name=k;i.value=v;f.append(i)});document.body.append(f);f.submit();f.remove()}
+function fb(n){const d=document.createElement("div");d.className="s";d.style.setProperty("--k","#7a6bd0");d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><div class='fb'><button data-v='이해'>😊 이해했어요</button><button data-v='어려움'>🤔 아직 어려워요</button></div>";d.querySelectorAll("button").forEach(b=>b.onclick=()=>{log(b.dataset.v,n);d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><br>"+(b.dataset.v=="이해"?"좋아요! 😊":"괜찮아요, 수업 때 같이 봐요! 🤔")+" 기록했어요."});$("out").append(d)}
+function gate(){const g=$("gate");$("app").hidden=true;g.hidden=false;
+g.innerHTML='<h2>누구예요? 👋</h2><p>선생님께 받은 접속코드 6자리를 입력해 주세요.<br>사용 기록 확인용이고 선생님만 봐요.</p><input id="gp" maxlength="6" placeholder="접속코드" autocomplete="off" autocapitalize="characters"><p id="ge" hidden>코드가 맞지 않아요. 다시 확인해 주세요.</p><button id="go" disabled>시작하기</button>';
+$("gp").oninput=e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"");$("go").disabled=e.target.value.length!=6;$("ge").hidden=true};
+$("gp").onkeydown=e=>{if(e.key=="Enter")$("go").click()};
+$("go").onclick=async()=>{const k=$("gp").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(k)),c=CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")];if(!c){$("ge").hidden=false;return}me={c,n:c=="선생님"?"김이슬":k,p:""};try{localStorage.setItem("iseul_code_a",JSON.stringify(me))}catch(e){}start()}}
+function start(){$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_a")}catch(e){}gate()};w.append(s,a);log("접속","-")}
+function graph(g){
+let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
+if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
+const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
+const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
+let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10${g.noy?"":`zM${X(0)} 1l-5 11h10`}z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350${g.noy?"":`M${X(0)} 6V240`}" stroke="var(--sub)" fill="none"/>`;
+const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);if(!g.noy){ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}")}if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
+f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(g.kx||326,Y(g.k[0])-11,g.k[1])}
+for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
+g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t&&Math.abs(y)>1e-9&&!/f\(|[=,]/.test(t)){const z=Y(0);o+=`<path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${y<0?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t,{throwOnError:false})}</span>`}else if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
+return `<div class="gw">${o}</svg>${L}</div>`}
+function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min(290/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
+const M={};for(const k in g.pts)M[k]=[35+(g.pts[k][0]-x0)*u,40+(y1-g.pts[k][1])*u];
+const cx=P.length&&Object.values(M).reduce((a,p)=>a+p[0],0)/P.length,cy=Object.values(M).reduce((a,p)=>a+p[1],0)/P.length;
+const un=(a,b)=>{const d=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[(b[0]-a[0])/d,(b[1]-a[1])/d]};
+let L="",o=`<svg viewBox="0 0 360 ${H}" role="img" aria-label="도형">`;
+if(g.fill)o+=`<polygon points="${[...g.fill].map(k=>M[k])}" fill="#e8a33d" opacity=".22"/>`;
+for(const [k,r] of (g.circ||[]))o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="${r*u}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [k,r] of (g.arc||[]))o+=`<path d="M${M[k][0]-r*u} ${M[k][1]}A${r*u} ${r*u} 0 0 1 ${M[k][0]+r*u} ${M[k][1]}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [a,b] of g.lines)o+=`<path d="M${M[a]}L${M[b]}" stroke="var(--ink)" stroke-width="1.8" fill="none"/>`;
+for(const [a,v,b] of (g.right||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]);o+=`<path d="M${V[0]+p[0]*10} ${V[1]+p[1]*10}l${q[0]*10} ${q[1]*10}l${-p[0]*10} ${-p[1]*10}" fill="none" stroke="var(--ink)"/>`}
+for(const [a,b,t] of (g.len||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2];let n=[-d[1],d[0]];if(n[0]*(m[0]-cx)+n[1]*(m[1]-cy)<0||(a+b)=="CH")n=[-n[0],-n[1]];if((a+b)=="CH")n=[1,0];
+o+=`<path d="M${A}Q${m[0]+n[0]*32} ${m[1]+n[1]*32} ${B}" fill="none" stroke="var(--main)" stroke-dasharray="4 3"/>`;
+L+=`<span class="lb" style="left:${(m[0]+n[0]*25)/3.6}%;top:${(m[1]+n[1]*25)/H*100}%;transform:translate(-50%,-50%)">${katex.renderToString(t,{throwOnError:false})}</span>`}
+for(const [a,b,n] of (g.eq||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2],nn=[-d[1],d[0]];for(let i=0;i<n;i++){const t=(i-(n-1)/2)*5;o+=`<path d="M${m[0]+d[0]*t-nn[0]*6} ${m[1]+d[1]*t-nn[1]*6}L${m[0]+d[0]*t+nn[0]*6} ${m[1]+d[1]*t+nn[1]*6}" stroke="#d0342c" stroke-width="2" fill="none"/>`}}
+for(const [a,v,b,t] of (g.ang||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]),w=un([0,0],[p[0]+q[0],p[1]+q[1]]),c=[V[0]+w[0]*36,V[1]+w[1]*36];o+=t==2?`<path d="M${c[0]-4} ${c[1]-4}L${c[0]+4} ${c[1]+4}M${c[0]+4} ${c[1]-4}L${c[0]-4} ${c[1]+4}" stroke="#d0342c" stroke-width="2" fill="none"/>`:`<circle cx="${c[0]}" cy="${c[1]}" r="3.6" fill="#d0342c"/>`}
+for(const k in M){if((g.hid||[]).includes(k))continue;const d=un([cx,cy],M[k]);o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="2.5"/><text x="${M[k][0]+d[0]*13}" y="${M[k][1]+d[1]*13+5}" text-anchor="middle">${k}</text>`}
+return `<div class="gw">${o}</svg>${L}</div>`}
+const $=id=>document.getElementById(id);
+/* 화면보다 긴 수식은 =, ⇒ 앞에서 줄바꿈 (그래도 길면 +,- 앞, 마지막엔 글자 축소) */
+function cut(x,re){const o=[];let dp=0,last=0;const tk=/\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let m;while((m=tk.exec(x))){const t=m[0];
+if(["{","(","[","\\{","\\left","\\begin"].includes(t))dp++;else if(["}",")","]","\\}","\\right","\\end"].includes(t))dp--;
+else if(!dp&&re.test(t)&&x.slice(last,m.index).replace(/\\[ ,;!]|\\q?quad|\s/g,"")){o.push(x.slice(last,m.index));last=m.index}}o.push(x.slice(last));return o}
+const REL=/^(=|<|>|\\(Rightarrow|Leftrightarrow|le|ge|ne|neq|leq|geq|approx))$/,ADD=/^[+-]$/;
+function fit(d){const W=d.clientWidth-22;if(W<=0||!window.katex)return;
+d.querySelectorAll(".katex").forEach(k=>{if(k.closest(".lb,.ax,.fit,.an"))return;const h=k.querySelector(".katex-html"),a=k.querySelector("annotation");if(!h||!a)return;
+const wide=e=>[...e.querySelectorAll(".base")].reduce((t,b)=>t+b.getBoundingClientRect().width,0);if(wide(h)<=W)return;
+const disp=!!k.closest(".katex-display"),box=document.createElement("span");box.className="fit"+(disp?" mid":"");const old=disp?k.closest(".katex-display"):k;old.after(box);
+const draw=(e,x)=>katex.render((disp?"\\displaystyle ":"")+(/^\s*([=<>+-]|\\(Rightarrow|Leftrightarrow|le|ge|ne))/.test(x)?"{}":"")+x,e,{throwOnError:false});
+const line=()=>{const e=document.createElement("span");e.className="ln";box.append(e);return e};
+const w=x=>{const e=line();draw(e,x);const v=wide(e);e.remove();return v};
+let parts=cut(a.textContent,REL).flatMap((p,i)=>w(p)>W-(i?0:40)?cut(p,ADD):[p]),cur="",rows=[];
+parts.forEach(p=>{if(cur&&w(cur+p)>W-(rows.length?0:40)){rows.push(cur);cur=p}else cur+=p});rows.push(cur);
+rows.forEach((x,i)=>{if(i)box.append(document.createElement("br"));const e=line();draw(e,x);const v=wide(e);if(v>W)e.style.fontSize=(W/v*.98)+"em"});old.remove()})}
+/* 화살표가 줄 끝에 혼자 남지 않게 뒤의 짧은 수식과 묶기 */
+function glue(d){const W=d.clientWidth;d.querySelectorAll(".katex").forEach(k=>{const m=k.previousSibling?k:k.parentElement,t=m.previousSibling;if(!t||t.nodeType!==3||!/→\u00a0$/.test(t.data)||k.getBoundingClientRect().width>W-60)return;
+const w=document.createElement("span");w.style.whiteSpace="nowrap";t.data=t.data.slice(0,-2);w.append("→\u00a0");m.before(w);w.append(m)})}
+/* 콤마 뒤 줄바꿈 (좌표·괄호 안 콤마는 그대로) */
+function parts(m){if(/\\begin/.test(m))return[m];const o=[];let d=0,last=0;const tk=/\\left|\\right|,(?:\\qquad|\\quad|\\[ ;,]| )+|\\\{|\\\}|\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let x;while((x=tk.exec(m))){const t=x[0];
+if(t==="{"||t==="("||t==="["||t==="\\{"||t==="\\left")d++;else if(t==="}"||t===")"||t==="]"||t==="\\}"||t==="\\right")d--;else if(t[0]===","&&t.length>1&&d<=0){o.push(m.slice(last,x.index));last=x.index+t.length}}
+o.push(m.slice(last));return o.every(v=>/[=<>]|\\(le|ge|ne|neq|leq|geq)(?![a-z])/.test(v))?o:[m]}
+function br(text){return text.split(/(\$\$[^$]*\$\$|\$[^$]*\$)/).map((t,i)=>{if(!(i%2))return t.replace(/,[ \t]+/g,"\n").replace(/,$/,"\n");const q=t.startsWith("$$")?"$$":"$";return parts(t.slice(q.length,-q.length)).map(v=>q+v+q).join("\n")}).join("")}
+/* '이므로·이면' 문장이 한 줄에 안 들어가면 결론을 다음 줄로 */
+function so(d){const W=d.clientWidth-20,stop=n=>!n||n.nodeName==="BR"||(n.nodeType===1&&(n.matches(".katex-display,.gw,svg,div,.mid")));
+for(const t of [...d.childNodes]){if(t.nodeType!==3)continue;const m=/(므로|이면|하면) +/.exec(t.data);if(!m)continue;
+let a=t,b=t;while(!stop(a.previousSibling))a=a.previousSibling;while(!stop(b.nextSibling))b=b.nextSibling;
+const seg=[];for(let n=a;;n=n.nextSibling){seg.push(n);if(n===b)break}
+const w=document.createElement("span");w.style.whiteSpace="nowrap";a.before(w);w.append(...seg);const over=w.getBoundingClientRect().width>W;w.replaceWith(...seg);
+if(over){const rest=t.splitText(m.index+m[0].length);t.data=t.data.trimEnd();rest.before(document.createElement("br"))}}}
+/* 조립제법 표: 가로줄은 세로줄 오른쪽에만, 나머지는 ㄴ자로 */
+function syn(src){let line=false,len=0;const rows=src.split("\\\\").map(r=>{const under=/\\hline/.test(r),c=r.replace(/\\hline/g,"").split("&").map(v=>v.trim());return{c,under}});
+const n=Math.max(...rows.map(r=>r.c.length));let h="";
+rows.forEach((r,i)=>{const res=r.under,next=rows[i+1]&&rows[i+1].under,c=r.c.slice();while(c.length<n)c.push("");
+let last=0;c.forEach((v,j)=>{if(v)last=j});let rem=0;
+if(res){if(last<len){last++;c[last]="0"}rem=last;len=last-1}else if(!i)len=last;
+h+="<tr>"+c.map((v,j)=>{const k=[];if(!j&&i<rows.length-1)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
+return'<div class="syn"><table>'+h+"</table></div>"}
+/* 수직선: 부등식마다 높이를 다르게, 공통부분은 음영. "변수|구간,..;..|눈금" (괄호=열림, 대괄호=닫힘, 값:표기) */
+function nline(spec){let[v,body,extra=""]=spec.split("|");const UN=v.endsWith("!");if(UN)v=v.slice(0,-1);const pos={},lab={};
+const end=t=>{t=t.trim();const i=t.indexOf(":"),n=i<0?t:t.slice(0,i);if(/inf$/.test(n))return n[0]==="-"?-Infinity:Infinity;lab[n]=i<0?n:t.slice(i+1);return pos[n]=+n};
+const sets=body.split(";").map(x=>x.split("U").map(iv=>{iv=iv.trim();const[a,b]=iv.slice(1,-1).split("~");return{a:end(a),b:end(b),ca:iv[0]==="[",cb:iv.slice(-1)==="]"}}));
+const mk={};if(extra)extra.split(";").forEach(t=>{t=t.trim();const sg=/[+-]$/.test(t)&&!/^-?[\d.]+$/.test(t)?t.slice(-1):"",u=sg?t.slice(0,-1):t;end(u);if(sg)mk[+u.split(":")[0]]=sg});
+const vals=[...new Set(Object.values(pos))].sort((a,b)=>a-b),m=vals.length,X=x=>x===-Infinity?6:x===Infinity?322:m<2?170:44+vals.indexOf(x)*(244/(m-1));
+const H=i=>30+i*20,top=H(sets.length-1)+10,Y=top,C=["#2f6fd6","#e07b1a","#8a3fb5"];
+const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>UN?sets.some(S=>inSet(S,x)):sets.every(S=>inSet(S,x));
+const pts=[-Infinity,...vals,Infinity];let o="";
+for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],mid=a===-Infinity?b-1:b===Infinity?a+1:(a+b)/2;if(all(mid))o+=`<rect x="${X(a)}" y="${Y-H(0)}" width="${X(b)-X(a)}" height="${H(0)}" fill="#d0342c" fill-opacity=".22"/>`}
+o+=`<path d="M2 ${Y}H334" stroke="#888" stroke-width="1.2" fill="none"/><path d="M340 ${Y}l-8 -3.5v7z" fill="#888"/>`;
+let dots="";sets.forEach((S,i)=>S.forEach(r=>{const h=Y-H(i),x1=X(r.a),x2=X(r.b);let d=r.a===-Infinity?`M${x1} ${h}`:`M${x1} ${Y}V${h}`;d+=`H${x2}`;if(r.b!==Infinity)d+=`V${Y}`;o+=`<path d="${d}" stroke="${C[i%3]}" stroke-width="2" fill="none"/>`;
+[[r.a,r.ca],[r.b,r.cb]].forEach(([x,c])=>{if(isFinite(x))dots+=`<circle cx="${X(x)}" cy="${Y}" r="3.6" fill="${c?C[i%3]:"var(--card)"}" stroke="${C[i%3]}" stroke-width="1.6"/>`})}));
+const H2=Y+40,L=(x,y,t)=>`<div class="lb" style="left:${x/3.4}%;top:${y/H2*100}%;transform:translate(-50%,-50%);background:none">$${t}$</div>`;
+vals.forEach((x,i)=>{const l=i?(vals[i-1]+x)/2:x-1,r=i<m-1?(vals[i+1]+x)/2:x+1;if(all(x)&&!all(l)&&!all(r))dots+=`<circle cx="${X(x)}" cy="${Y}" r="6.5" fill="none" stroke="#d0342c" stroke-width="2.5"/>`});
+for(const x in mk)dots+=mk[x]==="+"?`<circle cx="${X(+x)}" cy="${Y}" r="5" fill="#d0342c" stroke="#d0342c"/>`:`<circle cx="${X(+x)}" cy="${Y}" r="5" fill="var(--card)" stroke="#d0342c" stroke-width="2.2"/>`;
+let l="";for(const n in pos)l+=L(X(pos[n]),Y+(lab[n].includes("frac")?23:15),lab[n]);l+=L(334,Y+13,v);
+return`<div class="gw nl"><svg viewBox="0 0 340 ${H2}" width="100%">${o}${dots}</svg>${l}</div>${Object.keys(mk).length?`<div style="text-align:center;font-size:15px;color:#d0342c;margin:0 0 6px">${Object.values(mk).includes("+")?"● 들어가야 하는 수":""}${Object.values(mk).includes("+")&&Object.values(mk).includes("-")?"　　":""}${Object.values(mk).includes("-")?"○ 들어가면 안 되는 수":""}</div>`:""}`}
+function pfig(spec){const S={u:[30,-1],u0:[46,-1],u2:[62,-1],d:[62,1],d0:[46,1],d2:[30,1]};
+return'<div style="display:flex;justify-content:center;gap:18px;margin:6px 0">'+spec.split(";").map(it=>{const i=it.indexOf(":"),k=it.slice(0,i),cap=it.slice(i+1),[vy,d]=S[k];let p="";for(let j=-20;j<=20;j++){const t=j/20;p+=(j>-20?"L":"M")+(60+t*34).toFixed(1)+" "+(vy+d*28*t*t).toFixed(1)}
+return'<div style="text-align:center"><svg viewBox="'+(d>0?"0 24 120 70":"0 0 120 68")+'" width="104" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 46H110" stroke="var(--sub)" fill="none"/><path d="M116 46l-8 -3.5v7z" fill="var(--sub)"/><path d="'+p+'" stroke="#2f6fd6" stroke-width="2.5" fill="none"/>'+(k.endsWith("0")?'<circle cx="60" cy="46" r="3.6" fill="#d0342c"/>':"")+'<text x="108" y="38" font-size="13" font-style="italic" fill="var(--sub)" font-family="KaTeX_Main,serif">x</text></svg><div style="font-size:12px">'+cap+'</div></div>'}).join("")+'</div>'}
+function sfig(spec){const it=spec.split(";"),cup=(i)=>{const f=i==it.length-1?"#4f9bdc":"#8ec5f0";return'<svg viewBox="0 0 64 72" width="52" aria-hidden="true" style="display:block;margin:0 auto"><path d="M10.7 26L53.3 26L48 66H16Z" fill="'+f+'" fill-opacity=".7"/><path d="M8 6L16 66H48L56 6" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/></svg>'};
+return'<div style="display:flex;justify-content:center;align-items:flex-start;gap:6px;margin:8px 0">'+it.map((t,i)=>{const[a,b]=t.split("|");return(i?'<div style="font-size:22px;margin-top:22px">'+(i==it.length-1?"=":"+")+'</div>':"")+'<div style="text-align:center;font-size:12px;line-height:1.5">'+cup(i)+'<div>'+a+'</div><div>'+b+'</div></div>'}).join("")+'</div>'}
+function cfig(spec){const[u,per,v,e0]=spec.split("|"),e=+e0,rows=["f","f","d","f","m"];if(e>2)rows.push("e","d","e");else for(let i=0;i<e;i++)rows.push("e");
+const st=34,H=rows.length*st+14;let o="",l="";const L=(x,y,t)=>l+=`<span class="lb" style="left:${x/3.6}%;top:${y/H*100}%;transform:translate(-50%,-50%);background:none;text-align:center">${t}</span>`;
+const br=(x0,i0,i1,s)=>`<path d="M${x0} ${10+i0*st}h${6*s}V${10+i1*st+26}h${-6*s}" fill="none" stroke="var(--ink)" stroke-width="1.6"/>`,mid=(i0,i1)=>(10+i0*st+10+i1*st+26)/2;
+rows.forEach((r,i)=>{const y=10+i*st;if(r==="d"){L(155,y+13,"⋮");return}o+=`<rect x="95" y="${y}" width="120" height="26" rx="3" fill="${r==="m"?"#e8a33d":"none"}" fill-opacity=".25" stroke="var(--ink)" stroke-width="1.8"${r==="e"?' stroke-dasharray="5 4"':""}/>`;if(r==="f")L(155,y+13,`$${per}$명`);if(r==="m")L(155,y+13,`$1$~$${per}$명`)});
+const n=rows.length-1;o+=br(86,0,n,-1)+br(222,0,3,1)+br(222,5,n,1);
+L(40,mid(0,n),`${u}<br>$${v}$개`);L(300,mid(0,3),`$(${v}-${e+1})$개는<br>$${per}$명씩 가득`);L(300,mid(4,4),`마지막 ${u}`);L(300,mid(5,n),`빈 ${u}<br>$${e}$개`);
+return`<div class="gw" style="max-width:360px"><svg viewBox="0 0 360 ${H}" aria-hidden="true" style="width:100%;display:block">${o}</svg>${l}</div>`}
+function box(title,color,text,g,F){const T=[];text=text.replace(/@A«([^»]*)»/g,(m,b)=>"@T"+(T.push(ann(b))-1)+"@").replace(/@H«([^»]*)»/g,(m,b)=>"@T"+(T.push('<div class="fig">'+FIG[b]+"</div>")-1)+"@");text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@").replace(/@P«([^»]*)»/g,(m,b)=>"@T"+(T.push(pfig(b))-1)+"@").replace(/@C«([^»]*)»/g,(m,b)=>"@T"+(T.push(cfig(b))-1)+"@").replace(/@S«([^»]*)»/g,(m,b)=>"@T"+(T.push(sfig(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").replace(/\*\*(.+?)\*\*/g,"\u0001$1\u0002").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"").replace(/\u0001/g,'<span class="em">').replace(/\u0002/g,"</span>");
+d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
+let cur=null;
+function place(n){const nav=$("nav"),out=$("out"),bs=[...nav.children].filter(x=>x!==out),cols=getComputedStyle(nav).gridTemplateColumns.split(" ").length,i=bs.findIndex(b=>b.textContent==n),e=Math.min(bs.length-1,Math.floor(i/cols)*cols+cols-1);bs[e].after(out);return bs[i]}
+function show(n){const q=Q[n];cur=n;$("out").classList.toggle("hw",true);for(const b of $("nav").children)b.setAttribute("aria-pressed",b.textContent==n);const pb=place(n);setTimeout(()=>{try{pb.scrollIntoView({block:"start",behavior:"smooth"})}catch(e){}},50);
+$("out").textContent="";T0=T1=Date.now();log("문제열기",n);
+const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
+nx("❓ 힌트 보기",()=>{log("힌트_"+sec(),n);box("❓ 힌트","#c99520",q.h);
+nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+sec(),n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+sec(),n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)})})})}
+for(const n in Q){const b=document.createElement("button");b.textContent=n;b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
+document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_code_a")||"null")}catch(e){me=null}me&&me.n&&Object.values(CODES).includes(me.c)?start():gate()});
+</script></body></html>
